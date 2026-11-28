@@ -4,11 +4,11 @@
  *   fetched (header x-wc-fetched-at) so the app can show "dado de DD/MM" when offline.
  * - Other origins (YouTube, Open-Meteo): untouched (network only).
  */
-const VERSION = '8455da6e74';
+const VERSION = 'df77d5f68a';
 const SHELL_CACHE = 'wc-shell-' + VERSION;
 const DATA_CACHE = 'wc-data-v1';
 const IMG_CACHE = 'wc-img-v1';
-const PRECACHE = ["./","assets/index-B2JoZ-1P.js","assets/index-D0AqxQKe.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
+const PRECACHE = ["./","assets/index-CbsmDci5.js","assets/index-CXtaXmnV.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
 const DATA_FILES = ["data/auctions.json","data/lots.json","data/news.json","data/own-auctions.json","data/products.json","data/quotes.json"];
 const MATCH = { ignoreSearch: true, ignoreVary: true };
 const SCOPE = self.registration.scope;
@@ -78,6 +78,8 @@ async function staleWhileRevalidate(event) {
   const cache = await caches.open(DATA_CACHE);
   const key = request.url.split('?')[0];
   const cached = await cache.match(key, MATCH);
+  // Read the cached bytes now: the cached response is handed to the page below and its body is consumed there.
+  const cachedBuf = cached ? await cached.clone().arrayBuffer() : null;
 
   const network = fetch(key, { cache: 'no-cache' })
     .then(async (response) => {
@@ -86,9 +88,9 @@ async function staleWhileRevalidate(event) {
       const stamped = stamp(response, body);
       notifyClients({ type: 'net', ok: true });
       let changed = true;
-      if (cached) changed = !sameBytes(await cached.clone().arrayBuffer(), body);
+      if (cachedBuf) changed = !sameBytes(cachedBuf, body);
       await cache.put(key, stamped.clone());
-      if (cached && changed) await notifyClients({ type: 'data-updated', url: key });
+      if (cachedBuf && changed) await notifyClients({ type: 'data-updated', url: key });
       return stamped;
     })
     .catch(() => {

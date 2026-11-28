@@ -13,12 +13,15 @@
     <meta name="apple-mobile-web-app-title" content="West Cowboy" />
     <meta name="format-detection" content="telephone=no" />
     <link rel="manifest" href="./manifest.webmanifest" />
+    <!-- Start the two files of the first screen with the HTML: saves one round trip on weak 3G. -->
+    <link rel="preload" href="./data/auctions.json" as="fetch" crossorigin />
+    <link rel="preload" href="./data/quotes.json" as="fetch" crossorigin />
     <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <title>West Cowboy</title>
     <style>html{background:#3b2416}#splash{color:#f4ede0;background:#3b2416;flex-direction:column;justify-content:center;align-items:center;gap:16px;font:600 20px system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;display:flex;position:fixed;top:0;bottom:0;left:0;right:0}#splash svg{width:88px;height:88px}</style>
-    <script type="module" crossorigin src="./assets/index-B2JoZ-1P.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D0AqxQKe.css">
+    <script type="module" crossorigin src="./assets/index-CbsmDci5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CXtaXmnV.css">
   </head>
   <body>
     <div id="app">
