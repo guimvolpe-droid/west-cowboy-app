@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Bebedouro"><rect width="200" height="200" rx="28" fill="#F4EDE0"/><ellipse cx="100" cy="172" rx="62" ry="8" fill="#6B4226" opacity=".14"/>
+<path d="M34 96h132l-10 58c-1 6-6 10-12 10H56c-6 0-11-4-12-10z" fill="#3F6B3A" stroke="#4A2E1A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M42 104c20 10 96 10 116 0" fill="#9cc3d9" stroke="#4A2E1A" stroke-width="4"/>
+<path d="M150 96V60c0-8-6-14-14-14h-18" fill="none" stroke="#6B4226" stroke-width="7" stroke-linecap="round"/>
+<circle cx="132" cy="106" r="9" fill="#C9A227" stroke="#4A2E1A" stroke-width="4"/>
+<path d="M112 40v14" stroke="#6B4226" stroke-width="7" stroke-linecap="round"/>
+</svg>

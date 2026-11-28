@@ -1,0 +1,11 @@
+{
+  "auctions": [
+    {
+      "id": "wc-1",
+      "title": "1º Leilão West Cowboy",
+      "status": "em_preparacao",
+      "whenLabel": null,
+      "description": "Nosso primeiro leilão está em preparação. Deixe seu interesse e avisamos quando a data, o local e os lotes estiverem definidos."
+    }
+  ]
+}

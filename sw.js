@@ -1,0 +1,151 @@
+/* West Cowboy service worker (hand-written).
+ * - App shell and images: cache-first.
+ * - /data/*.json: stale-while-revalidate; each cached copy is stamped with the time it was
+ *   fetched (header x-wc-fetched-at) so the app can show "dado de DD/MM" when offline.
+ * - Other origins (YouTube, Open-Meteo): untouched (network only).
+ */
+const VERSION = '8455da6e74';
+const SHELL_CACHE = 'wc-shell-' + VERSION;
+const DATA_CACHE = 'wc-data-v1';
+const IMG_CACHE = 'wc-img-v1';
+const PRECACHE = ["./","assets/index-B2JoZ-1P.js","assets/index-D0AqxQKe.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
+const DATA_FILES = ["data/auctions.json","data/lots.json","data/news.json","data/own-auctions.json","data/products.json","data/quotes.json"];
+const MATCH = { ignoreSearch: true, ignoreVary: true };
+const SCOPE = self.registration.scope;
+
+function stamp(response, body) {
+  const headers = new Headers(response.headers);
+  headers.set('x-wc-fetched-at', new Date().toISOString());
+  return new Response(body, { status: 200, statusText: 'OK', headers });
+}
+
+/** Stores every data file at install, so the app works offline right after the first visit. */
+async function warmData() {
+  const cache = await caches.open(DATA_CACHE);
+  await Promise.all(
+    DATA_FILES.map(async (f) => {
+      const url = new URL(f, SCOPE).toString();
+      try {
+        const res = await fetch(url, { cache: 'no-cache' });
+        if (res.ok) await cache.put(url, stamp(res, await res.arrayBuffer()));
+      } catch {
+        /* offline during install: the data will be cached on first use */
+      }
+    }),
+  );
+}
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches
+      .open(SHELL_CACHE)
+      .then((cache) => cache.addAll(PRECACHE.map((p) => new URL(p, SCOPE).toString())))
+      .then(() => warmData())
+      .then(() => self.skipWaiting()),
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((k) => k.startsWith('wc-shell-') && k !== SHELL_CACHE)
+            .map((k) => caches.delete(k)),
+        ),
+      )
+      .then(() => self.clients.claim()),
+  );
+});
+
+function sameBytes(a, b) {
+  if (a.byteLength !== b.byteLength) return false;
+  const x = new Uint8Array(a);
+  const y = new Uint8Array(b);
+  for (let i = 0; i < x.length; i++) if (x[i] !== y[i]) return false;
+  return true;
+}
+
+async function notifyClients(message) {
+  const all = await self.clients.matchAll({ type: 'window' });
+  for (const c of all) c.postMessage(message);
+}
+
+async function staleWhileRevalidate(event) {
+  const request = event.request;
+  const cache = await caches.open(DATA_CACHE);
+  const key = request.url.split('?')[0];
+  const cached = await cache.match(key, MATCH);
+
+  const network = fetch(key, { cache: 'no-cache' })
+    .then(async (response) => {
+      if (!response.ok) return null;
+      const body = await response.clone().arrayBuffer();
+      const stamped = stamp(response, body);
+      notifyClients({ type: 'net', ok: true });
+      let changed = true;
+      if (cached) changed = !sameBytes(await cached.clone().arrayBuffer(), body);
+      await cache.put(key, stamped.clone());
+      if (cached && changed) await notifyClients({ type: 'data-updated', url: key });
+      return stamped;
+    })
+    .catch(() => {
+      notifyClients({ type: 'net', ok: false });
+      return null;
+    });
+
+  if (cached) {
+    event.waitUntil(network);
+    return cached;
+  }
+  const fresh = await network;
+  return (
+    fresh ||
+    new Response(JSON.stringify({ offline: true }), {
+      status: 503,
+      headers: { 'content-type': 'application/json' },
+    })
+  );
+}
+
+async function cacheFirst(request, cacheName, fallbackUrl) {
+  const cache = await caches.open(cacheName);
+  const hit = await caches.match(request, MATCH);
+  if (hit) return hit;
+  try {
+    const response = await fetch(request);
+    if (response.ok && response.type === 'basic') await cache.put(request, response.clone());
+    return response;
+  } catch (err) {
+    if (fallbackUrl) {
+      const fallback = await caches.match(fallbackUrl, MATCH);
+      if (fallback) return fallback;
+    }
+    throw err;
+  }
+}
+
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+  if (!request.url.startsWith(SCOPE)) return;
+  const path = request.url.slice(SCOPE.length).split('?')[0];
+
+  if (path.startsWith('data/') && path.endsWith('.json')) {
+    event.respondWith(staleWhileRevalidate(event));
+    return;
+  }
+  if (request.mode === 'navigate') {
+    event.respondWith(cacheFirst(new URL('./', SCOPE).toString(), SHELL_CACHE, null));
+    return;
+  }
+  if (path.startsWith('img/')) {
+    event.respondWith(cacheFirst(request, IMG_CACHE, null));
+    return;
+  }
+  event.respondWith(cacheFirst(request, SHELL_CACHE, null));
+});

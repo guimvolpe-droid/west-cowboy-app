@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Sela"><rect width="200" height="200" rx="28" fill="#F4EDE0"/><ellipse cx="100" cy="172" rx="62" ry="8" fill="#6B4226" opacity=".14"/>
+<path d="M36 104c0-8 6-12 14-12h100c8 0 14 4 14 12v20c0 8-6 12-14 12H50c-8 0-14-4-14-12z" fill="#3F6B3A" stroke="#4A2E1A" stroke-width="5"/>
+<path d="M44 100c-2-20 4-36 16-40 6 18 22 30 46 30 14 0 24-6 30-14l6-14" fill="#6B4226" stroke="#4A2E1A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44 100h102l-4-24" fill="#6B4226" stroke="#4A2E1A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M142 62c0-10 4-16 12-16" fill="none" stroke="#4A2E1A" stroke-width="8" stroke-linecap="round"/>
+<circle cx="156" cy="46" r="7" fill="#C9A227" stroke="#4A2E1A" stroke-width="4"/>
+<path d="M54 104c28 6 60 6 86 0" fill="none" stroke="#C9A227" stroke-width="4" stroke-dasharray="6 5"/>
+<path d="M88 98h26l-4 46H92z" fill="#6B4226" stroke="#4A2E1A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M86 144h30l-3 18H89z" fill="#C9A227" stroke="#4A2E1A" stroke-width="4" stroke-linejoin="round"/>
+</svg>

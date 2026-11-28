@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Vacina"><rect width="200" height="200" rx="28" fill="#F4EDE0"/><ellipse cx="100" cy="172" rx="62" ry="8" fill="#6B4226" opacity=".14"/>
+<rect x="70" y="58" width="60" height="110" rx="12" fill="#fff" stroke="#6B4226" stroke-width="5"/>
+<rect x="80" y="34" width="40" height="26" rx="5" fill="#C9A227" stroke="#6B4226" stroke-width="5"/>
+<rect x="70" y="96" width="60" height="40" fill="#3F6B3A"/>
+<path d="M92 116h16M100 108v16" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<rect x="70" y="58" width="60" height="110" rx="12" fill="none" stroke="#6B4226" stroke-width="5"/>
+</svg>

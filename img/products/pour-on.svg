@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Frasco pour-on"><rect width="200" height="200" rx="28" fill="#F4EDE0"/><ellipse cx="100" cy="172" rx="62" ry="8" fill="#6B4226" opacity=".14"/>
+<path d="M66 70h68v86c0 8-6 14-14 14H80c-8 0-14-6-14-14z" fill="#3F6B3A" stroke="#6B4226" stroke-width="5"/>
+<path d="M80 70V54h40v16" fill="#fff" stroke="#6B4226" stroke-width="5"/>
+<path d="M90 54V36h20v18" fill="#C9A227" stroke="#6B4226" stroke-width="5"/>
+<path d="M110 40l26-10" stroke="#6B4226" stroke-width="5" stroke-linecap="round"/>
+<rect x="76" y="96" width="48" height="40" rx="6" fill="#F4EDE0"/>
+<path d="M86 108h28M86 122h18" stroke="#6B4226" stroke-width="5" stroke-linecap="round"/>
+</svg>

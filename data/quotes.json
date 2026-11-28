@@ -1,0 +1,397 @@
+{
+  "updatedAt": "2026-11-28",
+  "quotes": [
+    {
+      "product": "boi_gordo",
+      "market": "São Paulo (Indicador CEPEA/ESALQ, à vista)",
+      "uf": "SP",
+      "priceCents": 39820,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.38,
+      "source": {
+        "name": "CEPEA/Esalq-USP - Indicador do boi gordo (CC BY-NC 4.0)",
+        "url": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "bezerro",
+      "market": "MS (Indicador CEPEA/ESALQ, bezerro Nelore, peso médio 193,14 kg)",
+      "uf": "MS",
+      "priceCents": 367462,
+      "unit": "cabeca",
+      "referenceDate": "2026-11-27",
+      "changePct": -0.07,
+      "source": {
+        "name": "CEPEA/Esalq-USP - Indicador do bezerro MS (CC BY-NC 4.0)",
+        "url": "https://www.cepea.org.br/br/indicador/bezerro.aspx",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "BA - média estadual (Indicador Datagro)",
+      "uf": "BA",
+      "priceCents": 38830,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.63,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "GO - média estadual (Indicador Datagro)",
+      "uf": "GO",
+      "priceCents": 39055,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.27,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MS - média estadual (Indicador Datagro)",
+      "uf": "MS",
+      "priceCents": 39004,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": -0.01,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MG - média estadual (Indicador Datagro)",
+      "uf": "MG",
+      "priceCents": 39307,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.14,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "PA - média estadual (Indicador Datagro)",
+      "uf": "PA",
+      "priceCents": 38448,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.78,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "RO - média estadual (Indicador Datagro)",
+      "uf": "RO",
+      "priceCents": 38456,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.75,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "TO - média estadual (Indicador Datagro)",
+      "uf": "TO",
+      "priceCents": 38802,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.27,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "PR - média estadual (Indicador Datagro)",
+      "uf": "PR",
+      "priceCents": 39500,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.0,
+      "source": {
+        "name": "Datagro - Indicador do Boi (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-do-boi",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "BA - média estadual (Indicador Datagro)",
+      "uf": "BA",
+      "priceCents": 35618,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": -0.41,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "GO - média estadual (Indicador Datagro)",
+      "uf": "GO",
+      "priceCents": 37002,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.49,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "MT - média estadual (Indicador Datagro)",
+      "uf": "MT",
+      "priceCents": 35107,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.86,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "MS - média estadual (Indicador Datagro)",
+      "uf": "MS",
+      "priceCents": 36665,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": -0.27,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "MG - média estadual (Indicador Datagro)",
+      "uf": "MG",
+      "priceCents": 37597,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.2,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "PA - média estadual (Indicador Datagro)",
+      "uf": "PA",
+      "priceCents": 36691,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.44,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "RO - média estadual (Indicador Datagro)",
+      "uf": "RO",
+      "priceCents": 34779,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": -0.85,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "SP - média estadual (Indicador Datagro)",
+      "uf": "SP",
+      "priceCents": 37136,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 1.76,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "TO - média estadual (Indicador Datagro)",
+      "uf": "TO",
+      "priceCents": 36808,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": 0.09,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "vaca_gorda",
+      "market": "PR - média estadual (Indicador Datagro)",
+      "uf": "PR",
+      "priceCents": 35720,
+      "unit": "arroba",
+      "referenceDate": "2026-11-26",
+      "changePct": -0.06,
+      "source": {
+        "name": "Datagro - Indicador da Vaca (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/indicador-da-vaca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Araputanga (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37500,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.0,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Barra do Garças (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37228,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.0,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Cuiabá (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37533,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.0,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Juara (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37119,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.01,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Matupá (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37456,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.02,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Rondonópolis (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37490,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.0,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Sinop (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37309,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.01,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "product": "boi_gordo",
+      "market": "MT - Vila Rica (IMEA, à vista)",
+      "uf": "MT",
+      "priceCents": 37240,
+      "unit": "arroba",
+      "referenceDate": "2026-11-27",
+      "changePct": 0.0,
+      "source": {
+        "name": "IMEA - Boi à vista (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/cotacoes/boi-gordo/boi-a-vista-imea",
+        "collectedAt": "2026-11-28"
+      }
+    }
+  ]
+}

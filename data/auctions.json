@@ -1,0 +1,2561 @@
+{
+  "updatedAt": "2026-11-28",
+  "auctions": [
+    {
+      "id": "2026-11-29-leilao-virtual-circuito-matinha-touros-jovens",
+      "title": "Leilão Virtual Circuito Matinha - Touros Jovens",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-29T09:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91674-leilao-virtual-circuito-matinha-touros-jovens",
+      "youtubeVideoId": "wO-xXXTTicY",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Canal Rural / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91674-leilao-virtual-circuito-matinha-touros-jovens",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-5-mega-leilao-geracao-de-ouro-terra-brava-jovens-doadoras",
+      "title": "5º Mega Leilão Geração de Ouro Terra Brava - Jovens Doadoras",
+      "auctioneer": "Programa Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-29T09:30:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91672-5-mega-leilao-geracao-de-ouro-terra-brava-jovens-doadoras",
+      "youtubeVideoId": "vEfuzg2LhwE",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web Plus / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91672-5-mega-leilao-geracao-de-ouro-terra-brava-jovens-doadoras",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-574-leilao-virtual-mb-leiloes",
+      "title": "574º Leilão Virtual MB Leilões",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=574-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "SDvzCwzLDM0",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=574-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-leilao-gir-leiteiro-girolando-marques",
+      "title": "Leilão Gir Leiteiro & Girolando Marques",
+      "auctioneer": "Programa Leilões",
+      "kind": "leite",
+      "breeds": [
+        "Girolando",
+        "Gir Leiteiro"
+      ],
+      "startsAt": "2026-11-29T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91795-leilao-gir-leiteiro-girolando-marques",
+      "youtubeVideoId": "sjeIRLK4buc",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91795-leilao-gir-leiteiro-girolando-marques",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-leilao-reserva-especial-japarandura-ganar-touros",
+      "title": "Leilão Reserva Especial Japarandura Ganar – Touros",
+      "auctioneer": "Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-29T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Araçatuba",
+      "uf": "SP",
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Pa-CebpXWJ0",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "CTV / Lance Rural",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-leilao-snl-fest-2026",
+      "title": "Leilão SNL Fest 2026",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-29T10:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Domingos Martins",
+      "uf": "ES",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91675-leilao-snl-fest-2026",
+      "youtubeVideoId": "HEt0awV6QQA",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91675-leilao-snl-fest-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-2-leilao-direito-de-viver",
+      "title": "2º Leilão Direito de Viver",
+      "auctioneer": "Virtual Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T11:30:00-03:00",
+      "mode": "virtual",
+      "city": "Boa Vista",
+      "uf": "RR",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/2o-leilao-direito-de-viver/",
+      "youtubeVideoId": "imwyIJiNowg",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/2o-leilao-direito-de-viver/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-1-leilao-elite-rfa-haras-amigos",
+      "title": "1º Leilão Elite RFA Haras & Amigos",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-11-29T13:00:00-03:00",
+      "mode": "hibrido",
+      "city": "São Carlos",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91696-1-leilao-elite-rfa-haras-amigos",
+      "youtubeVideoId": "TW8oxD2cRM4",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91696-1-leilao-elite-rfa-haras-amigos",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-7-leilao-capital-do-nortao",
+      "title": "7º Leilão Capital do Nortão",
+      "auctioneer": "Ricardo Nicolau Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T14:00:00-03:00",
+      "mode": "presencial",
+      "city": "Sinop",
+      "uf": "MT",
+      "officialUrl": "https://arrobaplay.com/leiloes/7-leilao-capital-do-nortao",
+      "youtubeVideoId": "BODxJeOLApg",
+      "youtubeChannelUrl": "https://www.youtube.com/@ricardonicolauleiloes",
+      "broadcaster": "AgroCanal",
+      "source": {
+        "name": "Agenda Canal do Boi / ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/7-leilao-capital-do-nortao",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-leilao-virtual-fazenda-elidio-lima-convidados",
+      "title": "Leilão Virtual Fazenda Elídio Lima & Convidados",
+      "auctioneer": "Programa Leilões / Programa MT",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91625-leilao-virtual-fazenda-elidio-lima-convidados",
+      "youtubeVideoId": "B-BjP3gCktc",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Agro + / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91625-leilao-virtual-fazenda-elidio-lima-convidados",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-leilao-virtual-cabanha-sao-caetano",
+      "title": "Leilão Virtual Cabanha São Caetano",
+      "auctioneer": "Programa Leilões / Parceria Leilões",
+      "kind": "outros",
+      "breeds": [],
+      "startsAt": "2026-11-29T17:00:00-03:00",
+      "mode": "virtual",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91827-leilao-virtual-cabanha-sao-caetano",
+      "youtubeVideoId": "hWClyO5YnFU",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91827-leilao-virtual-cabanha-sao-caetano",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-1-leilao-asd-pega",
+      "title": "1º Leilão ASD Pêga",
+      "auctioneer": "Connect Leilões",
+      "kind": "outros",
+      "breeds": [
+        "Pêga"
+      ],
+      "startsAt": "2026-11-29T19:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "Xc9MfGXt7jg",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-leilao-basca-por-elas",
+      "title": "Leilão Basca por Elas",
+      "auctioneer": "Programa Leilões / Parceria Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Crioulo"
+      ],
+      "startsAt": "2026-11-30T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91858-leilao-basca-por-elas",
+      "youtubeVideoId": "8sVta-xd12Y",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91858-leilao-basca-por-elas",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-leilao-nelore-parana-especial-final-de-ano-1-dia",
+      "title": "Leilão Nelore Paranã – Especial Final de Ano (1º dia)",
+      "auctioneer": "Programa Leilões / Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-30T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91838-leilao-nelore-parana-especial-final-de-ano",
+      "youtubeVideoId": "zfDptpYZcVI",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91838-leilao-nelore-parana-especial-final-de-ano",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-leilao-presencial-de-natal-geo-convidados",
+      "title": "Leilão Presencial de Natal Géo & Convidados",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-30T19:00:00-03:00",
+      "mode": "presencial",
+      "city": "Pedro Leopoldo",
+      "uf": "MG",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91870-leilao-presencial-de-natal-geo-convidados",
+      "youtubeVideoId": "IwXPdFmhBnM",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91870-leilao-presencial-de-natal-geo-convidados",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-leilao-reserva-especial-japarandura-ganar-matrizes",
+      "title": "Leilão Reserva Especial Japarandura Ganar – Matrizes",
+      "auctioneer": "Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-30T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Araçatuba",
+      "uf": "SP",
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "O104jM9StT8",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "CTV / Lance Rural",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-leilao-virtual-quarter-horse-selection",
+      "title": "Leilão Virtual Quarter Horse Selection",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-11-30T19:30:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91864-leilao-virtual-quarter-horse-selection",
+      "youtubeVideoId": "sOXeAmRnxK8",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91864-leilao-virtual-quarter-horse-selection",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-leilao-virtual-fazenda-api-etapa-matrizes",
+      "title": "Leilão Virtual Fazenda API - Etapa Matrizes",
+      "auctioneer": "Programa Leilões / Agreste Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-30T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Catu",
+      "uf": "BA",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91677-leilao-virtual-fazenda-api-etapa-matrizes",
+      "youtubeVideoId": "KqXhflBvgqg",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91677-leilao-virtual-fazenda-api-etapa-matrizes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-mega-leilao-cpex-2026-edicao-leite-girolando",
+      "title": "Mega Leilão CPEX 2026 – Edição Leite (Girolando)",
+      "auctioneer": "Programa Leilões",
+      "kind": "leite",
+      "breeds": [
+        "Girolando"
+      ],
+      "startsAt": "2026-11-30T20:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Mogi Mirim",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91873-mega-leilao-cpex-2026-edicao-leite",
+      "youtubeVideoId": "z2GAafwkOuM",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91873-mega-leilao-cpex-2026-edicao-leite",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-01-leilao-nelore-parana-especial-final-de-ano-2-dia",
+      "title": "Leilão Nelore Paranã – Especial Final de Ano (2º dia)",
+      "auctioneer": "Programa Leilões / Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-01T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91791-leilao-nelore-parana-especial-final-de-ano",
+      "youtubeVideoId": "fZ6oQWqt-SI",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91791-leilao-nelore-parana-especial-final-de-ano",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-01-leilao-fazenda-caruana-virtual",
+      "title": "Leilão Fazenda Caruana Virtual",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-01T19:30:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91840-leilao-fazenda-caruana-virtual",
+      "youtubeVideoId": "o_6JJ78E2aQ",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91840-leilao-fazenda-caruana-virtual",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-01-leilao-katayama-trilogia-tropa-de-servico",
+      "title": "Leilão Katayama Trilogia – Tropa de Serviço",
+      "auctioneer": "Central Leilões",
+      "kind": "cavalos",
+      "breeds": [],
+      "startsAt": "2026-12-01T19:30:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-01-leilao-virtual-circuito-matinha-matrizes-paridas",
+      "title": "Leilão Virtual Circuito Matinha - Matrizes Paridas",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-01T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91793-leilao-virtual-circuito-matinha-matrizes-paridas",
+      "youtubeVideoId": "03oA6B1Em08",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91793-leilao-virtual-circuito-matinha-matrizes-paridas",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-01-mega-leilao-cpex-2026-edicao-leite-gir",
+      "title": "Mega Leilão CPEX 2026 – Edição Leite (Gir)",
+      "auctioneer": "Programa Leilões",
+      "kind": "leite",
+      "breeds": [
+        "Gir"
+      ],
+      "startsAt": "2026-12-01T20:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Mogi Mirim",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91874-mega-leilao-cpex-2026-edicao-leite",
+      "youtubeVideoId": "AcHLL4n6toY",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91874-mega-leilao-cpex-2026-edicao-leite",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-02-leilao-mbs-performance-sale",
+      "title": "Leilão MBS Performance Sale",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-02T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Jaguariúna",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91839-leilao-mbs-performance-sale",
+      "youtubeVideoId": "jg9hMCu2k74",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91839-leilao-mbs-performance-sale",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-02-leilao-nelore-parana-especial-final-de-ano-3-dia",
+      "title": "Leilão Nelore Paranã – Especial Final de Ano (3º dia)",
+      "auctioneer": "Programa Leilões / Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-02T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91800-leilao-nelore-parana-especial-final-de-ano",
+      "youtubeVideoId": "uo_YLpWcvKY",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91800-leilao-nelore-parana-especial-final-de-ano",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-02-leilao-katayama-trilogia-bezerras-1-dia",
+      "title": "Leilão Katayama Trilogia – Bezerras (1º dia)",
+      "auctioneer": "Central Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-02T19:30:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-02-mega-leilao-cpex-2026-edicao-leite-sindi",
+      "title": "Mega Leilão CPEX 2026 – Edição Leite (Sindi)",
+      "auctioneer": "Programa Leilões",
+      "kind": "leite",
+      "breeds": [
+        "Sindi"
+      ],
+      "startsAt": "2026-12-02T20:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Mogi Mirim",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91875-mega-leilao-cpex-2026-edicao-leite",
+      "youtubeVideoId": "jhZzoJDRm38",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91875-mega-leilao-cpex-2026-edicao-leite",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-03-leilao-faria-lima-amigos",
+      "title": "Leilão Faria Lima & Amigos",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-03T18:00:00-03:00",
+      "mode": "hibrido",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91698-leilao-faria-lima-amigos",
+      "youtubeVideoId": "kvOJxkYKdn4",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91698-leilao-faria-lima-amigos",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-03-leilao-cattoni-origem-selecao-e-futuro",
+      "title": "Leilão Cattoni: Origem, Seleção e Futuro",
+      "auctioneer": "Programa Leilões / Parceria Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Angus",
+        "Brangus",
+        "Ultrablack"
+      ],
+      "startsAt": "2026-12-03T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91859-leilao-cattoni-origem-selecao-e-futuro",
+      "youtubeVideoId": "Gv9uudnGOVc",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91859-leilao-cattoni-origem-selecao-e-futuro",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-03-leilao-selecao-especial-do-chicao",
+      "title": "Leilão Seleção Especial do Chicão",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-03T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91877-leilao-selecao-especial-do-chicao",
+      "youtubeVideoId": "_rCPFltlb3s",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91877-leilao-selecao-especial-do-chicao",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-03-2-leilao-salvador-quarter-horse",
+      "title": "2° Leilão Salvador Quarter Horse",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-03T19:30:00-03:00",
+      "mode": "hibrido",
+      "city": "Salvador",
+      "uf": "BA",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91843-2-leilao-salvador-quarter-horse",
+      "youtubeVideoId": "9LGotNb7b_I",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91843-2-leilao-salvador-quarter-horse",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-03-leilao-katayama-trilogia-bezerras-2-dia",
+      "title": "Leilão Katayama Trilogia – Bezerras (2º dia)",
+      "auctioneer": "Central Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-03T19:30:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-03-62-leilao-baby-gir-calciolandia",
+      "title": "62° Leilão Baby Gir Calciolandia",
+      "auctioneer": "Programa Leilões",
+      "kind": "leite",
+      "breeds": [
+        "Gir"
+      ],
+      "startsAt": "2026-12-03T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91801-62-leilao-baby-gir-calciolandia",
+      "youtubeVideoId": "1cg1g3QpTZU",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Terra Viva / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91801-62-leilao-baby-gir-calciolandia",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-04-1-leilao-de-embrioes-embryo-select",
+      "title": "1º Leilão de Embriões Embryo Select",
+      "auctioneer": "Parceria Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Angus",
+        "Brangus",
+        "Hereford",
+        "Braford"
+      ],
+      "startsAt": "2026-12-04T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/1o-leilao-de-embrioes-embryo-select/",
+      "youtubeVideoId": "Bh1VUsLSBv0",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/1o-leilao-de-embrioes-embryo-select/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-04-leilao-raizes-do-futuro",
+      "title": "Leilão Raízes do Futuro",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-04T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Salvador",
+      "uf": "BA",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91803-leilao-raizes-do-futuro",
+      "youtubeVideoId": "-3fDujKrX_o",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91803-leilao-raizes-do-futuro",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-04-leilao-virtual-abcz-jovem",
+      "title": "Leilão Virtual ABCZ Jovem",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-04T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91868-leilao-virtual-abcz-jovem",
+      "youtubeVideoId": "GpXLJC4vjBU",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91868-leilao-virtual-abcz-jovem",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-05-leilao-virtual-qualidade-total",
+      "title": "Leilão Virtual Qualidade Total",
+      "auctioneer": "Central Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-05T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Araçatuba",
+      "uf": "SP",
+      "officialUrl": "https://arrobaplay.com/leiloes/leilao-virtual-qualidade-total-d297",
+      "youtubeVideoId": "FlW9egHKM-E",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanaldoBoiSBA",
+      "broadcaster": "Canal do Boi / CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-05-1-leilao-encontro-de-genetica-mp-ranch-nelore-wm-convidados",
+      "title": "1º Leilão Encontro de Genética – MP Ranch, Nelore WM & Convidados",
+      "auctioneer": "Central Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-05T12:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Vitória da Conquista",
+      "uf": "BA",
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-05-2-leilao-nelore-sao-pedro",
+      "title": "2º Leilão Nelore São Pedro",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-05T12:30:00-03:00",
+      "mode": "hibrido",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91679-2-leilao-nelore-sao-pedro",
+      "youtubeVideoId": "iY56bPT151w",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91679-2-leilao-nelore-sao-pedro",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-05-1-leilao-virtual-abs-z",
+      "title": "1º Leilão Virtual ABS Z",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-05T13:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91849-1-leilao-virtual-abs-z",
+      "youtubeVideoId": "zEltkLpwOdY",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91849-1-leilao-virtual-abs-z",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-05-6-leilao-nelore-arar-convidados",
+      "title": "6º Leilão Nelore Arar & Convidados",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-05T13:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "gEZIBRN2AGY",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-05-leilao-embasados-gir-leiteiro",
+      "title": "Leilão EmBASAdos Gir Leiteiro",
+      "auctioneer": "Programa Leilões",
+      "kind": "leite",
+      "breeds": [
+        "Gir"
+      ],
+      "startsAt": "2026-12-05T13:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91879-leilao-embasados-gir-leiteiro",
+      "youtubeVideoId": "rNzUUPf36W8",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91879-leilao-embasados-gir-leiteiro",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-05-leilao-rh-ranch-amigos-2026-1-dia",
+      "title": "Leilão RH Ranch & Amigos 2026 (1º dia)",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-05T13:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Campos dos Goytacazes",
+      "uf": "RJ",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91842-leilao-rh-ranch-amigos-2026",
+      "youtubeVideoId": "vqVyjajiH9s",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91842-leilao-rh-ranch-amigos-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-05-nelore-fest-2026",
+      "title": "Nelore Fest 2026",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-05T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91804-nelore-fest-2026",
+      "youtubeVideoId": "i8D82C_dpn8",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91804-nelore-fest-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-06-leilao-genetica-em-evidencia-nelore-bomm",
+      "title": "Leilão Genética em Evidência Nelore Bomm",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-06T09:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91851-leilao-genetica-em-evidencia-nelore-bomm",
+      "youtubeVideoId": "_qjFZ_vkgcE",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91851-leilao-genetica-em-evidencia-nelore-bomm",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-06-leilao-virtual-selecao-eliza-empreendimentos",
+      "title": "Leilão Virtual Seleção Eliza Empreendimentos",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-06T09:00:00-03:00",
+      "mode": "virtual",
+      "city": "São Paulo",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91775-leilao-virtual-selecao-eliza-empreendimentos",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91775-leilao-virtual-selecao-eliza-empreendimentos",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-06-2-mega-leilao-familia-luciano-duarte-convidados",
+      "title": "2º Mega Leilão Família Luciano Duarte & Convidados",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-06T10:00:00-03:00",
+      "mode": "hibrido",
+      "city": "São José dos Quatro Marcos",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=02-mega-leilao-familia-luciano-duarte-e-convidados-mb-leiloes",
+      "youtubeVideoId": "KWWDEW9fBfk",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=02-mega-leilao-familia-luciano-duarte-e-convidados-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-06-575-leilao-virtual-mb-leiloes-recinto",
+      "title": "575º Leilão Virtual MB Leilões (Recinto)",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-06T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=575-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "SDvzCwzLDM0",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=575-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-06-leilao-ceo-genetics-condominio-induberaba-convidados",
+      "title": "Leilão CEO Genetics Condomínio Induberaba & Convidados",
+      "auctioneer": "Central Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Indubrasil"
+      ],
+      "startsAt": "2026-12-06T10:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-06-leilao-rh-ranch-amigos-2026-2-dia",
+      "title": "Leilão RH Ranch & Amigos 2026 (2º dia)",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-06T13:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Campos dos Goytacazes",
+      "uf": "RJ",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91844-leilao-rh-ranch-amigos-2026",
+      "youtubeVideoId": "vqVyjajiH9s",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91844-leilao-rh-ranch-amigos-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-06-leilao-virtual-sindi-j-franca",
+      "title": "Leilão Virtual Sindi J.França",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Sindi"
+      ],
+      "startsAt": "2026-12-06T13:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "ka5yTMWltFQ",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-06-leilao-nelore-mcn",
+      "title": "Leilão Nelore MCN",
+      "auctioneer": "Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-06T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "Araçatuba",
+      "uf": "SP",
+      "officialUrl": "https://arrobaplay.com/leiloes/leilao-nelore-mcn",
+      "youtubeVideoId": "FTXVkQkVcro",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanaldoBoiSBA",
+      "broadcaster": "Canal do Boi / CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-06-leilao-virtual-fazenda-candelaria",
+      "title": "Leilão Virtual Fazenda Candelária",
+      "auctioneer": "Programa MT",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-06T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91811-leilao-virtual-fazenda-candelaria",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Agro + / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91811-leilao-virtual-fazenda-candelaria",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-06-leilao-reconquista",
+      "title": "Leilão Reconquista",
+      "auctioneer": "Programa Leilões / Parceria Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Angus",
+        "Brangus"
+      ],
+      "startsAt": "2026-12-06T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91862-leilao-reconquista",
+      "youtubeVideoId": "fia1p7jQE1c",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91862-leilao-reconquista",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-07-4-leilao-virtual-fazenda-imperio",
+      "title": "4º Leilão Virtual Fazenda Império",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-07T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91818-4-leilao-virtual-fazenda-imperio",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91818-4-leilao-virtual-fazenda-imperio",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-07-conexao-pampa-primavera-ovinos",
+      "title": "Conexão Pampa Primavera – Ovinos",
+      "auctioneer": "Agenda Remates",
+      "kind": "outros",
+      "breeds": [
+        "Merino Australiano",
+        "Corriedale"
+      ],
+      "startsAt": "2026-12-07T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Alegrete",
+      "uf": "RS",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/conexao-pampa-primavera-ovinos/",
+      "youtubeVideoId": "TmNXmA8CSyM",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/conexao-pampa-primavera-ovinos/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-07-leilao-virtual-nelore-ceip-grupo-dh",
+      "title": "Leilão Virtual Nelore CEIP Grupo DH",
+      "auctioneer": "Central Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-07T19:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "CwPNUVgJ5k8",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-07-embrioes-casa-branca-cpex",
+      "title": "Embriões Casa Branca Cpex",
+      "auctioneer": "Programa Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-07T20:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Mogi Mirim",
+      "uf": "SP",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91852-embrioes-casa-branca-cpex",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91852-embrioes-casa-branca-cpex",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-08-1-leilao-virtual-nelore-xito",
+      "title": "1º Leilão Virtual Nelore Xito",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-08T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91813-1-leilao-virtual-nelore-xito",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91813-1-leilao-virtual-nelore-xito",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-08-2-leilao-virtual-matrizes-mato-verde",
+      "title": "2º Leilão Virtual Matrizes Mato Verde",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-08T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91814-2-leilao-virtual-matrizes-mato-verde",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91814-2-leilao-virtual-matrizes-mato-verde",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-08-leilao-legado-quarto-de-milha",
+      "title": "Leilão Legado Quarto de Milha",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-08T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91893-leilao-legado-quarto-de-milha",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91893-leilao-legado-quarto-de-milha",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-08-leilao-virtual-touros-farroupilha",
+      "title": "Leilão Virtual Touros Farroupilha",
+      "auctioneer": "Central Leilões",
+      "kind": "elite",
+      "breeds": [],
+      "startsAt": "2026-12-08T19:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-08-4-leilao-virtual-estancia-sankara",
+      "title": "4º Leilão Virtual Estância Sankara",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-08T19:30:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91866-4-leilao-virtual-estancia-sankara",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91866-4-leilao-virtual-estancia-sankara",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-08-leilao-caruana",
+      "title": "Leilão Caruana",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-08T19:30:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91845-leilao-caruana",
+      "youtubeVideoId": "o_6JJ78E2aQ",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91845-leilao-caruana",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-08-leilao-super-trinca-nelore-scal-bezerras-e-novilhotas",
+      "title": "Leilão Super Trinca Nelore Scal – Bezerras e Novilhotas",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-08T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://arrobaplay.com/leiloes/leilao-super-trica-nelore-scal",
+      "youtubeVideoId": "n5yFryXBUms",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Canal do Boi",
+      "source": {
+        "name": "Agenda Canal do Boi / ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-super-trica-nelore-scal",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-09-2-leilao-elite-essencia-do-nelore",
+      "title": "2° Leilão Elite Essência do Nelore",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-09T19:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Teresina",
+      "uf": "PI",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91887-2-leilao-elite-essencia-do-nelore",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91887-2-leilao-elite-essencia-do-nelore",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-09-leilao-agropecuaria-badajos-nelore",
+      "title": "Leilão Agropecuária Badajós – Nelore",
+      "auctioneer": "Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-09T19:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "Canal do Criador / CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-09-leilao-gran-reserva-tradicao-azul",
+      "title": "Leilão Gran Reserva Tradição Azul",
+      "auctioneer": "Programa Leilões / Parceria Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Angus",
+        "Brangus",
+        "Ultrablack"
+      ],
+      "startsAt": "2026-12-09T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91863-leilao-gran-reserva-tradicao-azul",
+      "youtubeVideoId": "Bh1VUsLSBv0",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91863-leilao-gran-reserva-tradicao-azul",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-09-leilao-super-trinca-nelore-scal-novilhotas-e-matrizes",
+      "title": "Leilão Super Trinca Nelore Scal – Novilhotas e Matrizes",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-09T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal",
+      "youtubeVideoId": "RmLdEfiqQdg",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Canal do Boi",
+      "source": {
+        "name": "Agenda Canal do Boi / ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-09-nelore-shangrila",
+      "title": "Nelore Shangrilá",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-09T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91816-nelore-shangrila",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91816-nelore-shangrila",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-10-leilao-nelore-original",
+      "title": "Leilão Nelore Original",
+      "auctioneer": "Central Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-10T19:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "Canal do Criador / CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-10-leilao-elite-bavaresco",
+      "title": "Leilão Elite Bavaresco",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-10T20:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Maracaju",
+      "uf": "MS",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91817-leilao-elite-bavaresco",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91817-leilao-elite-bavaresco",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-10-leilao-super-trinca-nelore-scal-machos-jovens",
+      "title": "Leilão Super Trinca Nelore Scal – Machos Jovens",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-10T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal-e4e3",
+      "youtubeVideoId": "OEzVHt-31mM",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Canal do Boi",
+      "source": {
+        "name": "Agenda Canal do Boi / ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal-e4e3",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-11-leilao-joias-da-raca",
+      "title": "Leilão Joias da Raça",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-11T20:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Teresina",
+      "uf": "PI",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91822-leilao-joias-da-raca",
+      "youtubeVideoId": "irLZmtXiF4I",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": null,
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91822-leilao-joias-da-raca",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-11-leilao-pintado-fest-2026-1-dia",
+      "title": "Leilão Pintado Fest 2026 (1º dia)",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore Pintado"
+      ],
+      "startsAt": "2026-12-11T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91819-leilao-pintado-fest-2026",
+      "youtubeVideoId": "destr_s5ros",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91819-leilao-pintado-fest-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-12-78-leilao-a-pecuaria-nao-para",
+      "title": "78º Leilão A Pecuária Não Para",
+      "auctioneer": "Verdó Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-12T10:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Bauru",
+      "uf": "SP",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/78o-leilao-a-pecuaria-nao-para/",
+      "youtubeVideoId": "-TIBDnd6BiA",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/78o-leilao-a-pecuaria-nao-para/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-12-22-leilao-virtual-nelore-ceia-2026",
+      "title": "22º Leilão Virtual Nelore Ceia 2026",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-12T12:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91820-22-leilao-virtual-nelore-ceia-2026",
+      "youtubeVideoId": "bcV_ziYQToI",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web Plus / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91820-22-leilao-virtual-nelore-ceia-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-12-leilao-pintado-fest-2026-2-dia",
+      "title": "Leilão Pintado Fest 2026 (2º dia)",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore Pintado"
+      ],
+      "startsAt": "2026-12-12T12:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91824-leilao-pintado-fest-2026",
+      "youtubeVideoId": "destr_s5ros",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91824-leilao-pintado-fest-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-12-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados-1-etapa",
+      "title": "Leilão Fazenda Fortaleza – Tânia Cristina Carvalho e Convidados (1ª etapa)",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Sindi",
+        "Nelore Pintado"
+      ],
+      "startsAt": "2026-12-12T13:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "gvdZqveU6oU",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-12-leilao-de-touros-colonial",
+      "title": "Leilão de Touros Colonial",
+      "auctioneer": "Programa Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-12T13:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Guanambi",
+      "uf": "BA",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91892-leilao-de-touros-colonial",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91892-leilao-de-touros-colonial",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-13-ii-leilao-conexao-genetica-e-amigos",
+      "title": "II Leilão Conexão Genética e Amigos",
+      "auctioneer": "Programa Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-13T09:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91826-ii-leilao-conexao-genetica-e-amigos",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91826-ii-leilao-conexao-genetica-e-amigos",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-13-leilao-pintado-fest-2026-3-dia",
+      "title": "Leilão Pintado Fest 2026 (3º dia)",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore Pintado"
+      ],
+      "startsAt": "2026-12-13T09:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91825-leilao-pintado-fest-2026",
+      "youtubeVideoId": "destr_s5ros",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91825-leilao-pintado-fest-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-13-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
+      "title": "Leilão Virtual de Liquidação Fazenda Nova Esperança",
+      "auctioneer": "Programa Leilões",
+      "kind": "leite",
+      "breeds": [
+        "Girolando"
+      ],
+      "startsAt": "2026-12-13T09:30:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91901-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91901-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-13-576-leilao-virtual-mb-leiloes",
+      "title": "576º Leilão Virtual MB Leilões",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-13T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=576-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "SWyq8WBv-SI",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=576-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-13-4-leilao-tropa-nova-aurora-amigos",
+      "title": "4° Leilão Tropa Nova Aurora & Amigos",
+      "auctioneer": "Programa Leilões / Criar Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Quarto de Milha"
+      ],
+      "startsAt": "2026-12-13T11:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91846-4-leilao-tropa-nova-aurora-amigos",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web / TV Criar",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91846-4-leilao-tropa-nova-aurora-amigos",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-13-5-leilao-fazenda-sayonara-convidados-edicao-reservas",
+      "title": "5º Leilão Fazenda Sayonara & Convidados – Edição Reservas",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-13T12:00:00-03:00",
+      "mode": "presencial",
+      "city": "Brasil Novo",
+      "uf": "PA",
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "PHekH3-j70Y",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-13-leilao-criadores-de-nova-canaa-do-norte",
+      "title": "Leilão Criadores de Nova Canaã do Norte",
+      "auctioneer": "Ricardo Nicolau Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-13T14:00:00-03:00",
+      "mode": "presencial",
+      "city": "Nova Canaã do Norte",
+      "uf": "MT",
+      "officialUrl": "https://arrobaplay.com/leiloes/leilao-criadores-de-nova-canaa-do-norte",
+      "youtubeVideoId": "phUr1UcNcwM",
+      "youtubeChannelUrl": "https://www.youtube.com/@ricardonicolauleiloes",
+      "broadcaster": "AgroCanal",
+      "source": {
+        "name": "Agenda Canal do Boi / ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-criadores-de-nova-canaa-do-norte",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-13-leilao-guarita",
+      "title": "Leilão Guarita",
+      "auctioneer": "Parceria Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Angus",
+        "Brangus"
+      ],
+      "startsAt": "2026-12-13T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/leilao-guarita/",
+      "youtubeVideoId": "CSwnjhk2KJk",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/leilao-guarita/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-14-leilao-confraternizacao-2026-qualidade-total-e-central-pantanal-coxim",
+      "title": "Leilão Confraternização 2026 – Qualidade Total e Central Pantanal Coxim",
+      "auctioneer": "Central Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-14T18:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Araçatuba",
+      "uf": "SP",
+      "officialUrl": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+      "youtubeVideoId": "Izhoxw1cmZY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CentralLeiloes",
+      "broadcaster": "CTV",
+      "source": {
+        "name": "Agenda de leilões da Central Leilões",
+        "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-14-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados-2-etapa",
+      "title": "Leilão Fazenda Fortaleza – Tânia Cristina Carvalho e Convidados (2ª etapa)",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Sindi",
+        "Nelore Pintado"
+      ],
+      "startsAt": "2026-12-14T19:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "XgkxV7ibw-0",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-14-leilao-virtual-nelore-ibaneis-1-dia",
+      "title": "Leilão Virtual Nelore Ibaneis (1º dia)",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-14T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91829-leilao-virtual-nelore-ibaneis",
+      "youtubeVideoId": "qa0KPmOgb2U",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91829-leilao-virtual-nelore-ibaneis",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-14-matrizes-edap",
+      "title": "Matrizes Edap",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-14T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91830-matrizes-edap",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91830-matrizes-edap",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-15-1-leilao-virtual-apae-cuiaba",
+      "title": "1º Leilão Virtual APAE Cuiabá",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-15T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=01-leilao-virtual-apae-cuiaba-mb-leiloes",
+      "youtubeVideoId": "hxpLi88o9wY",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=01-leilao-virtual-apae-cuiaba-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-15-41-leilao-virtual-maab-fazenda-mula-preta",
+      "title": "41º Leilão Virtual Maab – Fazenda Mula Preta",
+      "auctioneer": "Connect Leilões",
+      "kind": "cavalos",
+      "breeds": [],
+      "startsAt": "2026-12-15T19:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "4oczoj7UiHw",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-15-leilao-virtual-nelore-ibaneis-2-dia",
+      "title": "Leilão Virtual Nelore Ibaneis (2º dia)",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-15T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91831-leilao-virtual-nelore-ibaneis",
+      "youtubeVideoId": "qa0KPmOgb2U",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91831-leilao-virtual-nelore-ibaneis",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-15-2-leilao-garf-poneis",
+      "title": "2° Leilão Garf Ponêis",
+      "auctioneer": "Programa Leilões / Parceria Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Pônei"
+      ],
+      "startsAt": "2026-12-15T19:30:00-03:00",
+      "mode": "hibrido",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91828-2-leilao-garf-poneis",
+      "youtubeVideoId": "q_gWZ4eYd0Q",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91828-2-leilao-garf-poneis",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-15-remate-gado-geral-tb-especial-de-natal",
+      "title": "Remate Gado Geral TB – Especial de Natal",
+      "auctioneer": "Tellechea & Bastos",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-15T19:30:00-03:00",
+      "mode": "hibrido",
+      "city": "Uruguaiana",
+      "uf": "RS",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/remate-gado-geral-tb-especial-de-natal/",
+      "youtubeVideoId": "8205wWiPNJY",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/remate-gado-geral-tb-especial-de-natal/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-15-nelore-floc",
+      "title": "Nelore Floc",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-15T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91832-nelore-floc",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal Rural / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91832-nelore-floc",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-16-1-leilao-garf-e-amigos",
+      "title": "1° Leilão Garf e Amigos",
+      "auctioneer": "Programa Leilões / Parceria Leilões",
+      "kind": "cavalos",
+      "breeds": [
+        "Crioulo"
+      ],
+      "startsAt": "2026-12-16T19:30:00-03:00",
+      "mode": "hibrido",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91890-1-leilao-garf-e-amigos",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91890-1-leilao-garf-e-amigos",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-16-touros-edap",
+      "title": "Touros Edap",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-16T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91834-touros-edap",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91834-touros-edap",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-17-6-leilao-nelore-bank-matrizes",
+      "title": "6º Leilão Nelore Bank Matrizes",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-17T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91835-6-leilao-nelore-bank-matrizes",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Canal do Criador / Remate Web / Lance Rural",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91835-6-leilao-nelore-bank-matrizes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-17-leilao-embrioes-hp",
+      "title": "Leilão Embriões HP",
+      "auctioneer": "Parceria Leilões",
+      "kind": "genetica",
+      "breeds": [],
+      "startsAt": "2026-12-17T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Porto Alegre",
+      "uf": "RS",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/leilao-embrioes-hp/",
+      "youtubeVideoId": "Bh1VUsLSBv0",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Lance Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/leilao-embrioes-hp/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-17-leilao-cascao",
+      "title": "Leilão Cascão",
+      "auctioneer": "Programa Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-17T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Londrina",
+      "uf": "PR",
+      "officialUrl": "https://www.lancerural.com.br/leiloes/leilao-cascao/",
+      "youtubeVideoId": "Bh1VUsLSBv0",
+      "youtubeChannelUrl": "https://www.youtube.com/@LanceRural",
+      "broadcaster": "Canal Rural",
+      "source": {
+        "name": "Agenda Lance Rural (Canal Rural)",
+        "url": "https://www.lancerural.com.br/leiloes/leilao-cascao/",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-17-leilao-virtual-parceiros-frigobom",
+      "title": "Leilão Virtual Parceiros Frigobom",
+      "auctioneer": "Ricardo Nicolau Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-17T20:00:00-03:00",
+      "mode": "virtual",
+      "city": "Sinop",
+      "uf": "MT",
+      "officialUrl": "https://arrobaplay.com/leiloes/leilao-virtual-parceiros-frigobom",
+      "youtubeVideoId": "ikFg8A_ROPw",
+      "youtubeChannelUrl": "https://www.youtube.com/@ricardonicolauleiloes",
+      "broadcaster": "Canal do Boi",
+      "source": {
+        "name": "Agenda Canal do Boi / ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-virtual-parceiros-frigobom",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-19-20-leilao-nelore-naturalmente-precoce-matrizes-de-eficiencia",
+      "title": "20º Leilão Nelore Naturalmente Precoce – Matrizes de Eficiência",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-19T13:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "lbBDD2z9ulU",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Connect Play",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-20-577-leilao-virtual-mb-leiloes",
+      "title": "577º Leilão Virtual MB Leilões",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-20T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=577-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "FK4mzgO-oIo",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=577-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-20-programa-de-domingo-leilao-encerramento-de-temporada-2026",
+      "title": "Programa de Domingo - Leilão Encerramento de Temporada 2026",
+      "auctioneer": "Programa MT / Soma Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-20T14:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://programaleiloes.com/agenda/leilao/91883-programa-de-domingo-leilao-encerramento-de-temporada-2026",
+      "youtubeVideoId": "KN5obtwH1Zk",
+      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
+      "broadcaster": "Agro + / Remate Web",
+      "source": {
+        "name": "Agenda Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91883-programa-de-domingo-leilao-encerramento-de-temporada-2026",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2027-01-10-578-leilao-virtual-mb-leiloes",
+      "title": "578º Leilão Virtual MB Leilões",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2027-01-10T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=578-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "QZq7XwAElQg",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=578-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2027-01-17-579-leilao-virtual-mb-leiloes",
+      "title": "579º Leilão Virtual MB Leilões",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2027-01-17T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=579-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "QAr3ctHSZjs",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=579-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2027-01-24-580-leilao-virtual-mb-leiloes",
+      "title": "580º Leilão Virtual MB Leilões",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2027-01-24T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=580-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "_NjGTK3UTp4",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=580-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2027-01-24-2-leilao-nelore-pintado-da-ca-vai-pintar-bonito",
+      "title": "2º Leilão Nelore Pintado da CA – Vai Pintar Bonito!",
+      "auctioneer": "Connect Leilões",
+      "kind": "elite",
+      "breeds": [
+        "Nelore Pintado"
+      ],
+      "startsAt": "2027-01-24T12:00:00-03:00",
+      "mode": "presencial",
+      "city": "Bonito",
+      "uf": "MS",
+      "officialUrl": "https://www.connectleiloes.com.br/agenda",
+      "youtubeVideoId": "jQPg-f0jtoE",
+      "youtubeChannelUrl": "https://www.youtube.com/channel/UCKV2wD963WvZG07mMQHvTOQ",
+      "broadcaster": "Canal do Boi",
+      "source": {
+        "name": "Agenda de leilões da Connect Leilões",
+        "url": "https://www.connectleiloes.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2027-01-31-581-leilao-virtual-mb-leiloes",
+      "title": "581º Leilão Virtual MB Leilões",
+      "auctioneer": "MB Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2027-01-31T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://www.mbleiloes.com.br/leilao?leilao=581-leilao-virtual-mb-leiloes",
+      "youtubeVideoId": "s5aA_Mj88MI",
+      "youtubeChannelUrl": "https://www.youtube.com/@mbleiloes",
+      "broadcaster": "Canal do Boi / AgroCanal",
+      "source": {
+        "name": "Agenda do site oficial da MB Leilões",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=581-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    }
+  ]
+}

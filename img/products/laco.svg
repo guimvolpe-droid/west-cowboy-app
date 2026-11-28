@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Laço"><rect width="200" height="200" rx="28" fill="#F4EDE0"/><ellipse cx="100" cy="172" rx="62" ry="8" fill="#6B4226" opacity=".14"/>
+<ellipse cx="96" cy="100" rx="52" ry="40" fill="none" stroke="#C9A227" stroke-width="9"/>
+<ellipse cx="96" cy="100" rx="38" ry="28" fill="none" stroke="#6B4226" stroke-width="9"/>
+<ellipse cx="96" cy="100" rx="24" ry="17" fill="none" stroke="#C9A227" stroke-width="9"/>
+<path d="M140 120c10 14 14 30 8 46" fill="none" stroke="#6B4226" stroke-width="9" stroke-linecap="round"/>
+<rect x="136" y="112" width="14" height="14" rx="3" fill="#3F6B3A" transform="rotate(20 143 119)"/>
+</svg>

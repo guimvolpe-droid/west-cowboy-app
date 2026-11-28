@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Manta para sela"><rect width="200" height="200" rx="28" fill="#F4EDE0"/><ellipse cx="100" cy="172" rx="62" ry="8" fill="#6B4226" opacity=".14"/>
+<path d="M48 64c34-10 70-10 104 0v78c-34 12-70 12-104 0z" fill="#3F6B3A" stroke="#4A2E1A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M60 76c28-7 52-7 80 0v58c-28 8-52 8-80 0z" fill="none" stroke="#C9A227" stroke-width="4" stroke-dasharray="8 6"/>
+<path d="M100 58v90" stroke="#4A2E1A" stroke-width="5"/>
+<path d="M74 100l12 10-12 10M126 100l-12 10 12 10" fill="none" stroke="#F4EDE0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

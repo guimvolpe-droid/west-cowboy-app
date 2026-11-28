@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Chapéu"><rect width="200" height="200" rx="28" fill="#F4EDE0"/><ellipse cx="100" cy="172" rx="62" ry="8" fill="#6B4226" opacity=".14"/>
+<path d="M22 122c20 24 136 24 156 0-4 22-40 34-78 34s-74-12-78-34z" fill="#6B4226" stroke="#4A2E1A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M60 124c-2-36 8-66 22-66 8 0 12 8 18 8s10-8 18-8c14 0 24 30 22 66-26 8-54 8-80 0z" fill="#6B4226" stroke="#4A2E1A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M62 110c24 8 52 8 76 0v12c-24 8-52 8-76 0z" fill="#C9A227"/>
+<path d="M100 66v34" stroke="#4A2E1A" stroke-width="4" opacity=".5"/>
+</svg>
