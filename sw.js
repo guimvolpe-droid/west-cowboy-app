@@ -1,14 +1,17 @@
 /* West Cowboy service worker (hand-written).
- * - App shell and images: cache-first.
+ * - App shell: cache-first (its file names carry a hash; the cache is versioned per build).
+ * - Images (/img/): stale-while-revalidate. They keep their names when replaced (a corrected
+ *   banner), so the cached copy is shown at once and checked against the network in background.
  * - /data/*.json: stale-while-revalidate; each cached copy is stamped with the time it was
  *   fetched (header x-wc-fetched-at) so the app can show "dado de DD/MM" when offline.
  * - Other origins (YouTube, Open-Meteo): untouched (network only).
  */
-const VERSION = '2ccd179804';
+const VERSION = 'd39edb6a35';
 const SHELL_CACHE = 'wc-shell-' + VERSION;
 const DATA_CACHE = 'wc-data-v1';
-const IMG_CACHE = 'wc-img-v1';
-const PRECACHE = ["./","assets/index-LSULnOZJ.js","assets/index-B0weX1aM.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
+// v1 was cache-first and never renewed: it is deleted on activate.
+const IMG_CACHE = 'wc-img-v2';
+const PRECACHE = ["./","assets/index-DWT2O55G.js","assets/index-Bz4B75fH.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
 const DATA_FILES = ["data/auction-media.json","data/auctions.json","data/lots.json","data/news.json","data/own-auctions.json","data/products.json","data/properties.json","data/quotes.json"];
 const MATCH = { ignoreSearch: true, ignoreVary: true };
 const SCOPE = self.registration.scope;
@@ -52,7 +55,10 @@ self.addEventListener('activate', (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((k) => k.startsWith('wc-shell-') && k !== SHELL_CACHE)
+            .filter(
+              (k) =>
+                (k.startsWith('wc-shell-') && k !== SHELL_CACHE) || (k.startsWith('wc-img-') && k !== IMG_CACHE),
+            )
             .map((k) => caches.delete(k)),
         ),
       )
@@ -112,6 +118,25 @@ async function staleWhileRevalidate(event) {
   );
 }
 
+/** Cached image right away; the network copy replaces it in the cache for the next view. */
+async function imageStaleWhileRevalidate(event) {
+  const request = event.request;
+  const cache = await caches.open(IMG_CACHE);
+  const hit = await cache.match(request, MATCH);
+  const network = fetch(request, { cache: 'no-cache' })
+    .then(async (response) => {
+      if (response.ok && response.type === 'basic') await cache.put(request, response.clone());
+      return response;
+    })
+    .catch(() => null);
+  if (hit) {
+    event.waitUntil(network);
+    return hit;
+  }
+  const fresh = await network;
+  return fresh || Response.error();
+}
+
 async function cacheFirst(request, cacheName, fallbackUrl) {
   const cache = await caches.open(cacheName);
   const hit = await caches.match(request, MATCH);
@@ -146,7 +171,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
   if (path.startsWith('img/')) {
-    event.respondWith(cacheFirst(request, IMG_CACHE, null));
+    event.respondWith(imageStaleWhileRevalidate(event));
     return;
   }
   event.respondWith(cacheFirst(request, SHELL_CACHE, null));
