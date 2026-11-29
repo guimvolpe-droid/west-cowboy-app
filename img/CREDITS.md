@@ -225,3 +225,39 @@ de imóvel e a região; não mostram os imóveis anunciados (os anúncios são f
 | `../fonts/source-sans-3-700.woff2` | Source Sans 3 700 (texto em negrito) | Adobe | [SIL OFL 1.1](https://openfontlicense.org) |
 
 Texto completo das licenças: `app/public/fonts/LICENSES.md`.
+
+## Equinos
+
+Fotos dos anúncios de equinos de demonstração (`equinos/`): Wikimedia Commons, licenças livres, baixadas em
+29/11/2026. Foram redimensionadas (máx. 1080 px) e convertidas para WebP; nenhuma outra alteração. As fotos
+ilustram a raça ou a categoria; não mostram os animais anunciados (os anúncios são fictícios).
+
+| Arquivo | Original | Autor | Licença |
+|---|---|---|---|
+| `equinos/appaloosa-potra-1.webp` | [Gepunktete Stute mit Fohlen Bretten.JPG](https://commons.wikimedia.org/wiki/File:Gepunktete_Stute_mit_Fohlen_Bretten.JPG) | 4028mdk09 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `equinos/arabe-egua-potro-1.webp` | [Arabian Simeon Stud (4428279955).jpg](https://commons.wikimedia.org/wiki/File:Arabian_Simeon_Stud_%284428279955%29.jpg) | Jimmy Baikovicius from Montevideo, Uruguay | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `equinos/arabe-tordilha-1.webp` | [Asil Arabian Mare AC2008 0001.jpg](https://commons.wikimedia.org/wiki/File:Asil_Arabian_Mare_AC2008_0001.jpg) | Alexander Kastler | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `equinos/burros-1.webp` | [Working mules in Argentina 02-02-2018.jpg](https://commons.wikimedia.org/wiki/File:Working_mules_in_Argentina_02-02-2018.jpg) | Kevin Degirmenci | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| `equinos/burros-2.webp` | [2 mules heads in Córdoba Province Argentina (249741183).jpg](https://commons.wikimedia.org/wiki/File:2_mules_heads_in_C%C3%B3rdoba_Province_Argentina_%28249741183%29.jpg) | Kevin Degirmenci | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| `equinos/campolina-baio-1.webp` | [Campolina newer morphology.jpg](https://commons.wikimedia.org/wiki/File:Campolina_newer_morphology.jpg) | Amazona01 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `equinos/campolina-baio-2.webp` | [Silver Campolina male 5 years.JPG](https://commons.wikimedia.org/wiki/File:Silver_Campolina_male_5_years.JPG) | Amazona01 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `equinos/campolina-pampa-1.webp` | [Pampa Campolina (cropped).JPG](https://commons.wikimedia.org/wiki/File:Pampa_Campolina_%28cropped%29.JPG) | Amazona01 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `equinos/campolina-preta-1.webp` | [Young black female.JPG](https://commons.wikimedia.org/wiki/File:Young_black_female.JPG) | Amazona01 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `equinos/crioulo-alazao-1.webp` | [Cavalo crioulo em monte alegre dos campos.JPG](https://commons.wikimedia.org/wiki/File:Cavalo_crioulo_em_monte_alegre_dos_campos.JPG) | Gabriel vicente oliveira | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `equinos/crioulo-garanhoes-1.webp` | [Pai e filho, garanhões premiados da raça Crioula..jpg](https://commons.wikimedia.org/wiki/File:Pai_e_filho%2C_garanh%C3%B5es_premiados_da_ra%C3%A7a_Crioula..jpg) | Kc.sminsights | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `equinos/crioulo-tordilho-1.webp` | [TORDILITO.jpg](https://commons.wikimedia.org/wiki/File:TORDILITO.jpg) | Comparceiro | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `equinos/egua-potro-1.webp` | [Mare & foal (9765098726).jpg](https://commons.wikimedia.org/wiki/File:Mare_%26_foal_%289765098726%29.jpg) | Carine06 from UK | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `equinos/egua-potro-2.webp` | [Mare on a pasture with two foals.jpg](https://commons.wikimedia.org/wiki/File:Mare_on_a_pasture_with_two_foals.jpg) | Горбунова М.С. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `equinos/eguas-potros-1.webp` | [Mares and Foals.jpg](https://commons.wikimedia.org/wiki/File:Mares_and_Foals.jpg) | DallasPenner | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `equinos/jumenta-cria-1.webp` | [Asino Amiatino 7.jpg](https://commons.wikimedia.org/wiki/File:Asino_Amiatino_7.jpg) | Justlettersandnumbers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `equinos/jumenta-pega-1.webp` | [Fazenda do IZ em Colina (49195807427).jpg](https://commons.wikimedia.org/wiki/File:Fazenda_do_IZ_em_Colina_%2849195807427%29.jpg) | agriculturasp | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `equinos/jumento-pega-1.webp` | [Jumento Pêga-Fazenda do Instituto de Zootecnia em Colina (49195644266).jpg](https://commons.wikimedia.org/wiki/File:Jumento_P%C3%AAga-Fazenda_do_Instituto_de_Zootecnia_em_Colina_%2849195644266%29.jpg) | agriculturasp | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `equinos/jumento-pega-2.webp` | [Fazenda do IZ em Colina (49195614891).jpg](https://commons.wikimedia.org/wiki/File:Fazenda_do_IZ_em_Colina_%2849195614891%29.jpg) | agriculturasp | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `equinos/mangalarga-marchador-garanhao-1.webp` | [Mangalarga Marchador.jpg](https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador.jpg) | Fábio Vidigal | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
+| `equinos/mangalarga-marchador-garanhao-2.webp` | [Mangalarga Marchador Conformação.jpg](https://commons.wikimedia.org/wiki/File:Mangalarga_Marchador_Conforma%C3%A7%C3%A3o.jpg) | Pbicalho | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
+| `equinos/mangalarga-paulista-1.webp` | [Mangalarga Paulista.jpg](https://commons.wikimedia.org/wiki/File:Mangalarga_Paulista.jpg) | sem autor informado | Public domain |
+| `equinos/mangalarga-paulista-2.webp` | [Colorado rn Mangalarga Paulista.jpg](https://commons.wikimedia.org/wiki/File:Colorado_rn_Mangalarga_Paulista.jpg) | Gilberto D Junqueira | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `equinos/mula-1.webp` | [Mule in Córdoba Province Argentina (249740821).jpg](https://commons.wikimedia.org/wiki/File:Mule_in_C%C3%B3rdoba_Province_Argentina_%28249740821%29.jpg) | Kevin Degirmenci | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| `equinos/pantaneiro-1.webp` | [Flavio André Cavalo Pantaneiro Corumba MS (40832644164).jpg](https://commons.wikimedia.org/wiki/File:Flavio_Andr%C3%A9_Cavalo_Pantaneiro_Corumba_MS_%2840832644164%29.jpg) | Flávio André / MTur Destinos | Public domain |
+| `equinos/ponei-1.webp` | [Pony and foal, Hollins Hill - geograph.org.uk - 5125073.jpg](https://commons.wikimedia.org/wiki/File:Pony_and_foal%2C_Hollins_Hill_-_geograph.org.uk_-_5125073.jpg) | Stephen Craven | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `equinos/quarto-de-milha-1.webp` | [ABQM - EMAPA - 280709 REFON 35.JPG](https://commons.wikimedia.org/wiki/File:ABQM_-_EMAPA_-_280709_REFON_35.JPG) | Jose Reynaldo da Fonseca | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
