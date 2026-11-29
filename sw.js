@@ -6,12 +6,12 @@
  *   fetched (header x-wc-fetched-at) so the app can show "dado de DD/MM" when offline.
  * - Other origins (YouTube, Open-Meteo): untouched (network only).
  */
-const VERSION = 'd39edb6a35';
+const VERSION = '502fdea886';
 const SHELL_CACHE = 'wc-shell-' + VERSION;
 const DATA_CACHE = 'wc-data-v1';
-// v1 was cache-first and never renewed: it is deleted on activate.
+// v1 was cache-first and never renewed: on activate its images are copied here, then it is deleted.
 const IMG_CACHE = 'wc-img-v2';
-const PRECACHE = ["./","assets/index-DWT2O55G.js","assets/index-Bz4B75fH.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
+const PRECACHE = ["./","assets/index-DEmkQ0z1.js","assets/index-CeC28UQb.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
 const DATA_FILES = ["data/auction-media.json","data/auctions.json","data/lots.json","data/news.json","data/own-auctions.json","data/products.json","data/properties.json","data/quotes.json"];
 const MATCH = { ignoreSearch: true, ignoreVary: true };
 const SCOPE = self.registration.scope;
@@ -48,20 +48,40 @@ self.addEventListener('install', (event) => {
   );
 });
 
+/**
+ * Moves the images of older image caches into the current one, then deletes them. Copies only what
+ * the current cache does not have yet: the copied images keep working offline right after an
+ * update and are revalidated against the network on their next view (stale-while-revalidate).
+ */
+async function migrateImages(keys) {
+  const old = keys.filter((k) => k.startsWith('wc-img-') && k !== IMG_CACHE);
+  if (!old.length) return;
+  const target = await caches.open(IMG_CACHE);
+  for (const name of old) {
+    try {
+      const source = await caches.open(name);
+      for (const request of await source.keys()) {
+        if (await target.match(request, MATCH)) continue;
+        const response = await source.match(request, MATCH);
+        if (response) await target.put(request, response);
+      }
+    } catch {
+      /* a failed copy only means that image is fetched again */
+    }
+    await caches.delete(name);
+  }
+}
+
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) =>
-        Promise.all(
-          keys
-            .filter(
-              (k) =>
-                (k.startsWith('wc-shell-') && k !== SHELL_CACHE) || (k.startsWith('wc-img-') && k !== IMG_CACHE),
-            )
-            .map((k) => caches.delete(k)),
-        ),
-      )
+      .then(async (keys) => {
+        await migrateImages(keys);
+        await Promise.all(
+          keys.filter((k) => k.startsWith('wc-shell-') && k !== SHELL_CACHE).map((k) => caches.delete(k)),
+        );
+      })
       .then(() => self.clients.claim()),
   );
 });
