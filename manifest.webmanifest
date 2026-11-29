@@ -8,8 +8,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#3B2416",
-  "theme_color": "#3B2416",
+  "background_color": "#14161F",
+  "theme_color": "#0D0F16",
   "categories": ["business", "news", "shopping"],
   "icons": [
     { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },

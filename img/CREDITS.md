@@ -215,3 +215,13 @@ de imóvel e a região; não mostram os imóveis anunciados (os anúncios são f
 | `properties/soja-mt-1.webp` | [SojaBrasnorte.jpg](https://commons.wikimedia.org/wiki/File:SojaBrasnorte.jpg) | Marcelo Camargo/Agência Brasil | [CC BY 3.0 br](https://creativecommons.org/licenses/by/3.0/br/) |
 | `properties/soja-pr-1.webp` | [Plantaciones de Soja en área rural de Porto Mauá, RS.jpg](https://commons.wikimedia.org/wiki/File:Plantaciones_de_Soja_en_%C3%A1rea_rural_de_Porto_Mau%C3%A1%2C_RS.jpg) | Leandro Kibisz | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `properties/vale-pasto-1.webp` | [De volta ao Vale (16383675107).jpg](https://commons.wikimedia.org/wiki/File:De_volta_ao_Vale_%2816383675107%29.jpg) | Otávio Nogueira from Fortaleza, BR | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+## Fontes
+
+| Arquivo | Família | Autor | Licença |
+| --- | --- | --- | --- |
+| `../fonts/rye-400.woff2` | Rye 400 (títulos e nome da marca) | Sorkin Type Co | [SIL OFL 1.1](https://openfontlicense.org) |
+| `../fonts/source-sans-3-400.woff2` | Source Sans 3 400 (texto) | Adobe | [SIL OFL 1.1](https://openfontlicense.org) |
+| `../fonts/source-sans-3-700.woff2` | Source Sans 3 700 (texto em negrito) | Adobe | [SIL OFL 1.1](https://openfontlicense.org) |
+
+Texto completo das licenças: `app/public/fonts/LICENSES.md`.

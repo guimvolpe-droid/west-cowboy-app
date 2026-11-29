@@ -6,12 +6,12 @@
  *   fetched (header x-wc-fetched-at) so the app can show "dado de DD/MM" when offline.
  * - Other origins (YouTube, Open-Meteo): untouched (network only).
  */
-const VERSION = 'f788589f4a';
+const VERSION = '4aca5d9ec9';
 const SHELL_CACHE = 'wc-shell-' + VERSION;
 const DATA_CACHE = 'wc-data-v1';
 // v1 was cache-first and never renewed: on activate its images are copied here, then it is deleted.
 const IMG_CACHE = 'wc-img-v2';
-const PRECACHE = ["./","assets/index-DXmWmrQl.js","assets/index-CeC28UQb.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
+const PRECACHE = ["./","assets/index-C49EIwqn.js","assets/index-fOcn5W3d.css","fonts/rye-400.woff2","fonts/source-sans-3-400.woff2","fonts/source-sans-3-700.woff2","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
 const DATA_FILES = ["data/auction-media.json","data/auctions.json","data/lots.json","data/news.json","data/own-auctions.json","data/products.json","data/properties.json","data/quotes.json"];
 const MATCH = { ignoreSearch: true, ignoreVary: true };
 const SCOPE = self.registration.scope;
