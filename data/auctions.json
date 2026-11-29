@@ -22,7 +22,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91674-leilao-virtual-circuito-matinha-touros-jovens",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-11-29-5-mega-leilao-geracao-de-ouro-terra-brava-jovens-doadoras",
@@ -139,6 +141,88 @@
       "youtubeVideoKind": "leilao"
     },
     {
+      "id": "2026-11-29-leilao-virtual-criadores-de-colider",
+      "title": "Leilão Virtual Criadores de Colíder",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Colíder",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "0_x2CClRvKQ",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-leilao-virtual-criadores-do-tocantins",
+      "title": "Leilão Virtual Criadores do Tocantins",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Palmas",
+      "uf": "TO",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "2026-11-29-leilao-virtual-agro-malaquias-e-convidados",
+      "title": "Leilão Virtual Agro Malaquias e Convidados",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T11:00:00-03:00",
+      "mode": "virtual",
+      "city": "Tangará da Serra",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "GTOlMD92IBo",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-11-29-leilao-virtual-criadores-de-rondonia",
+      "title": "Leilão Virtual Criadores de Rondônia",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T11:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cacoal",
+      "uf": "RO",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-11-29-2-leilao-direito-de-viver",
       "title": "2º Leilão Direito de Viver",
       "auctioneer": "Virtual Leilões",
@@ -201,6 +285,29 @@
         "url": "https://arrobaplay.com/leiloes/7-leilao-capital-do-nortao",
         "collectedAt": "2026-11-28"
       },
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: AgroCanal · 7ª edição"
+    },
+    {
+      "id": "2026-11-29-leilao-virtual-eb-corte-vale-do-araguaia",
+      "title": "Leilão Virtual EB Corte Vale do Araguaia",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-29T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "Água Boa",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "BWmki8UjWyQ",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
       "youtubeVideoKind": "leilao"
     },
     {
@@ -223,6 +330,28 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-29-leilao-leiloboi-virtual-de-corte",
+      "title": "Leilão Leiloboi Virtual de Corte",
+      "auctioneer": "Leiloboi",
+      "kind": "corte",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-11-29T17:00:00-03:00",
+      "mode": "virtual",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4069",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": "RuralPlay",
+      "source": {
+        "name": "Página do leilão no site da Leiloboi",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4069",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-11-29-leilao-virtual-cabanha-sao-caetano",
@@ -267,6 +396,26 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-11-30-4902-leilao-cabeceira-machos-correa-da-costa",
+      "title": "4902º Leilão Cabeceira Machos Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-11-30T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4902-leilao-cabeceira-machos-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4902-leilao-cabeceira-machos-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-11-30-leilao-basca-por-elas",
@@ -428,6 +577,26 @@
       "youtubeVideoKind": "leilao"
     },
     {
+      "id": "2026-12-01-4903-leilao-cabeceira-femeas-correa-da-costa",
+      "title": "4903º Leilão Cabeceira Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-01T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4903-leilao-cabeceira-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4903-leilao-cabeceira-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-12-01-leilao-nelore-parana-especial-final-de-ano-2-dia",
       "title": "Leilão Nelore Paranã – Especial Final de Ano (2º dia)",
       "auctioneer": "Programa Leilões / Central Leilões",
@@ -515,6 +684,29 @@
         "url": "https://programaleiloes.com/agenda/leilao/91793-leilao-virtual-circuito-matinha-matrizes-paridas",
         "collectedAt": "2026-11-28"
       },
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
+    },
+    {
+      "id": "2026-12-01-leilao-virtual-haras-corrego-da-mata-iii-edicao",
+      "title": "Leilão Virtual Haras Córrego da Mata - III Edição",
+      "auctioneer": "Fiel Leilões",
+      "kind": "cavalos",
+      "breeds": [],
+      "startsAt": "2026-12-01T20:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://canalterraviva.uol.com.br/leiloes",
+      "youtubeVideoId": "QX8XRD4WPUY",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Grade de leilões do Canal Terraviva",
+        "url": "https://canalterraviva.uol.com.br/leiloes",
+        "collectedAt": "2026-11-28"
+      },
       "youtubeVideoKind": "leilao"
     },
     {
@@ -539,6 +731,26 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-02-4904-leilao-machos-e-femeas-correa-da-costa",
+      "title": "4904º Leilão Machos e Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-02T15:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/490-leilao-machos-e-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/490-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-02-leilao-mbs-performance-sale",
@@ -631,6 +843,26 @@
       "youtubeVideoKind": "leilao"
     },
     {
+      "id": "2026-12-03-4905-leilao-machos-e-femeas-correa-da-costa",
+      "title": "4905º Leilão Machos e Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-03T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4905-leilao-machos-e-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4905-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-12-03-leilao-faria-lima-amigos",
       "title": "Leilão Faria Lima & Amigos",
       "auctioneer": "Programa Leilões",
@@ -651,7 +883,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91698-leilao-faria-lima-amigos",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-03-leilao-cattoni-origem-selecao-e-futuro",
@@ -700,6 +934,26 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-03-leilao-virtual-eb-corte-ms",
+      "title": "Leilão Virtual EB Corte MS",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-03T19:00:00-03:00",
+      "mode": "virtual",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-03-2-leilao-salvador-quarter-horse",
@@ -758,15 +1012,17 @@
       "city": "Londrina",
       "uf": "PR",
       "officialUrl": "https://programaleiloes.com/agenda/leilao/91801-62-leilao-baby-gir-calciolandia",
-      "youtubeVideoId": "1cg1g3QpTZU",
-      "youtubeChannelUrl": "https://www.youtube.com/@RemateWeb",
-      "broadcaster": "Terra Viva / Remate Web",
+      "youtubeVideoId": "jCZRevElGV8",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva / Remate Web",
       "source": {
         "name": "Agenda Programa Leilões (página do leilão)",
         "url": "https://programaleiloes.com/agenda/leilao/91801-62-leilao-baby-gir-calciolandia",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Terraviva · 62ª edição"
     },
     {
       "id": "2026-12-04-1-leilao-de-embrioes-embryo-select",
@@ -793,6 +1049,28 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-04-3-leilao-de-corte-dos-amigos-dourados-ms",
+      "title": "3º Leilão de Corte dos Amigos - Dourados/MS",
+      "auctioneer": "Leiloboi",
+      "kind": "corte",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-04T19:00:00-03:00",
+      "mode": "presencial",
+      "city": "Dourados",
+      "uf": "MS",
+      "officialUrl": "https://leiloboi.com.br/leiloes/3-leilao-de-corte-dos-amigos-dourados-ms-4074",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Leiloboi",
+        "url": "https://leiloboi.com.br/leiloes/3-leilao-de-corte-dos-amigos-dourados-ms-4074",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-04-leilao-raizes-do-futuro",
@@ -836,6 +1114,29 @@
       "source": {
         "name": "Agenda Programa Leilões (página do leilão)",
         "url": "https://programaleiloes.com/agenda/leilao/91868-leilao-virtual-abcz-jovem",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Leilão da ABCZ (Associação Brasileira dos Criadores de Zebu)"
+    },
+    {
+      "id": "2026-12-05-leilao-virtual-chave-de-ouro",
+      "title": "Leilão Virtual Chave de Ouro",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-05T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cuiabá",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "PvtimbXKrQU",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "leilao"
@@ -928,7 +1229,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91849-1-leilao-virtual-abs-z",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-05-6-leilao-nelore-arar-convidados",
@@ -1000,6 +1303,29 @@
       "youtubeVideoKind": "leilao"
     },
     {
+      "id": "2026-12-05-leilao-berro-show-edicao-serrita",
+      "title": "Leilão Berro Show - Edição Serrita",
+      "auctioneer": "Leilonorte",
+      "kind": "outros",
+      "breeds": [
+        "Dorper",
+        "White Dorper"
+      ],
+      "startsAt": "2026-12-05T15:00:00-03:00",
+      "mode": "hibrido",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.leilonorte.com/web/evento/1258/leilao-berro-show-edicao-serrita-assessoria-super-solucoes-dorper-white-dorper",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Calendário de eventos da Leilonorte",
+        "url": "https://www.leilonorte.com/",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-12-05-nelore-fest-2026",
       "title": "Nelore Fest 2026",
       "auctioneer": "Programa Leilões",
@@ -1043,7 +1369,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91851-leilao-genetica-em-evidencia-nelore-bomm",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-06-leilao-virtual-selecao-eliza-empreendimentos",
@@ -1087,7 +1415,9 @@
         "url": "https://www.mbleiloes.com.br/leilao?leilao=02-mega-leilao-familia-luciano-duarte-e-convidados-mb-leiloes",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal do Boi e AgroCanal · 2ª edição · Mega leilão"
     },
     {
       "id": "2026-12-06-575-leilao-virtual-mb-leiloes-recinto",
@@ -1111,6 +1441,27 @@
       "youtubeVideoKind": "canal"
     },
     {
+      "id": "2026-12-06-central-de-negocios-sul-do-mt",
+      "title": "Central de Negócios Sul do MT",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-06T10:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Rondonópolis",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "NH8QwSMSK7c",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
       "id": "2026-12-06-leilao-ceo-genetics-condominio-induberaba-convidados",
       "title": "Leilão CEO Genetics Condomínio Induberaba & Convidados",
       "auctioneer": "Central Leilões",
@@ -1132,6 +1483,26 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-06-leilao-virtual-criadores-de-rondonia",
+      "title": "Leilão Virtual Criadores de Rondônia",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-06T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cacoal",
+      "uf": "RO",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-06-leilao-rh-ranch-amigos-2026-2-dia",
@@ -1200,7 +1571,9 @@
         "url": "https://www.centralleiloes.com.br/agenda-de-leiloes.php",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "canal"
+      "youtubeVideoKind": "canal",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal do Boi"
     },
     {
       "id": "2026-12-06-leilao-virtual-fazenda-candelaria",
@@ -1226,6 +1599,73 @@
       "youtubeVideoKind": "canal"
     },
     {
+      "id": "2026-12-06-leilao-virtual-genetica-reprodutores-nelore-mammut-renato-perboni",
+      "title": "Leilão Virtual Genética Reprodutores Nelore Mammut - Renato Perboni",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "genetica",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-06T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "São Miguel do Araguaia",
+      "uf": "GO",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "8L1fHgtu3rw",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Terraviva"
+    },
+    {
+      "id": "2026-12-06-leilao-virtual-novilho-precoce-to",
+      "title": "Leilão Virtual Novilho Precoce-TO",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-06T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "Palmas",
+      "uf": "TO",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "2026-12-06-leilao-leiloboi-virtual-de-corte",
+      "title": "Leilão Leiloboi Virtual de Corte",
+      "auctioneer": "Leiloboi",
+      "kind": "corte",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-06T17:00:00-03:00",
+      "mode": "virtual",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4070",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": "RuralPlay",
+      "source": {
+        "name": "Página do leilão no site da Leiloboi",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4070",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-12-06-leilao-reconquista",
       "title": "Leilão Reconquista",
       "auctioneer": "Programa Leilões / Parceria Leilões",
@@ -1248,6 +1688,26 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-07-4906-leilao-machos-correa-da-costa",
+      "title": "4906º Leilão Machos Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-07T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4906-leilao-machos-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4906-leilao-machos-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-07-4-leilao-virtual-fazenda-imperio",
@@ -1340,7 +1800,29 @@
         "url": "https://programaleiloes.com/agenda/leilao/91852-embrioes-casa-branca-cpex",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "canal"
+      "youtubeVideoKind": "canal",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
+    },
+    {
+      "id": "2026-12-08-4907-leilao-femeas-correa-da-costa",
+      "title": "4907º Leilão Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-08T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4907-leilao-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4907-leilao-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-08-1-leilao-virtual-nelore-xito",
@@ -1386,7 +1868,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91814-2-leilao-virtual-matrizes-mato-verde",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "canal"
+      "youtubeVideoKind": "canal",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural · 2ª edição"
     },
     {
       "id": "2026-12-08-leilao-legado-quarto-de-milha",
@@ -1499,7 +1983,29 @@
         "url": "https://arrobaplay.com/leiloes/leilao-super-trica-nelore-scal",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal do Boi"
+    },
+    {
+      "id": "2026-12-09-4908-leilao-machos-e-femeas-correa-da-costa",
+      "title": "4908º Leilão Machos e Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-09T15:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4908-leilao-machos-e-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4908-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-09-2-leilao-elite-essencia-do-nelore",
@@ -1573,6 +2079,26 @@
       "youtubeVideoKind": "canal"
     },
     {
+      "id": "2026-12-09-3-leilao-elo-bh",
+      "title": "3º Leilão Elo BH",
+      "auctioneer": "Leilonorte",
+      "kind": "cavalos",
+      "breeds": [],
+      "startsAt": "2026-12-09T20:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.leilonorte.com/web/evento/1240/3-leilao-elo-bh-assessoria-antonio-celso-fortino-11-98272-9009-lucas-mazuco-11-99310-6180",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Calendário de eventos da Leilonorte",
+        "url": "https://www.leilonorte.com/",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-12-09-leilao-super-trinca-nelore-scal-novilhotas-e-matrizes",
       "title": "Leilão Super Trinca Nelore Scal – Novilhotas e Matrizes",
       "auctioneer": "Connect Leilões",
@@ -1593,7 +2119,9 @@
         "url": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal do Boi"
     },
     {
       "id": "2026-12-09-nelore-shangrila",
@@ -1616,7 +2144,29 @@
         "url": "https://programaleiloes.com/agenda/leilao/91816-nelore-shangrila",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "canal"
+      "youtubeVideoKind": "canal",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
+    },
+    {
+      "id": "2026-12-10-4909-leilao-machos-e-femeas-correa-da-costa",
+      "title": "4909º Leilão Machos e Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-10T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4909-leilao-machos-e-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4909-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-10-leilao-nelore-original",
@@ -1662,7 +2212,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91817-leilao-elite-bavaresco",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "canal"
+      "youtubeVideoKind": "canal",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-10-leilao-super-trinca-nelore-scal-machos-jovens",
@@ -1685,7 +2237,9 @@
         "url": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal-e4e3",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal do Boi"
     },
     {
       "id": "2026-12-11-leilao-joias-da-raca",
@@ -1731,7 +2285,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91819-leilao-pintado-fest-2026",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-12-78-leilao-a-pecuaria-nao-para",
@@ -1753,6 +2309,71 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-12-leilao-virtual-criadores-vale-do-guapore",
+      "title": "Leilão Virtual Criadores Vale do Guaporé",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-12T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Pontes e Lacerda",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "M4sA6xMIagc",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-12-161-leilao-fazenda-novo-horizonte",
+      "title": "161º Leilão Fazenda Novo Horizonte",
+      "auctioneer": "Leiloboi",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-12T12:00:00-03:00",
+      "mode": "hibrido",
+      "city": "Corumbá",
+      "uf": "MS",
+      "officialUrl": "https://leiloboi.com.br/leiloes/161-leilao-fazenda-novo-horizonte-3988",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": "AgroBrasil TV / RuralPlay",
+      "source": {
+        "name": "Página do leilão no site da Leiloboi",
+        "url": "https://leiloboi.com.br/leiloes/161-leilao-fazenda-novo-horizonte-3988",
+        "collectedAt": "2026-11-28"
+      },
+      "featured": true,
+      "featuredReason": "Leilão tradicional · 161ª edição · \"o maior leilão de gado comercial do Pantanal\""
+    },
+    {
+      "id": "2026-12-12-1-leilao-nelore-imperador-amigos",
+      "title": "1º Leilão Nelore Imperador & Amigos",
+      "auctioneer": "Leilonorte",
+      "kind": "outros",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-12T12:00:00-03:00",
+      "mode": "hibrido",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.leilonorte.com/web/evento/1245/1-leilao-nelore-imperador-amigos",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Calendário de eventos da Leilonorte",
+        "url": "https://www.leilonorte.com/",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-12-22-leilao-virtual-nelore-ceia-2026",
@@ -1798,7 +2419,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91824-leilao-pintado-fest-2026",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-12-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados-1-etapa",
@@ -1848,6 +2471,27 @@
       "youtubeVideoKind": "canal"
     },
     {
+      "id": "2026-12-12-leilao-virtual-eb-corte-vale-do-araguaia",
+      "title": "Leilão Virtual EB Corte Vale do Araguaia",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-12T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "Água Boa",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "awMUZeHh0VA",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
       "id": "2026-12-13-ii-leilao-conexao-genetica-e-amigos",
       "title": "II Leilão Conexão Genética e Amigos",
       "auctioneer": "Programa Leilões",
@@ -1891,7 +2535,9 @@
         "url": "https://programaleiloes.com/agenda/leilao/91825-leilao-pintado-fest-2026",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-13-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
@@ -1933,6 +2579,27 @@
       "source": {
         "name": "Agenda do site oficial da MB Leilões",
         "url": "https://www.mbleiloes.com.br/leilao?leilao=576-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-13-leilao-virtual-producao-matrizes-agropecuaria-conquista",
+      "title": "Leilão Virtual Produção & Matrizes Agropecuária Conquista",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-13T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Gurupi",
+      "uf": "TO",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "6MOn8DxmYa0",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "leilao"
@@ -2005,6 +2672,49 @@
       "youtubeVideoKind": "leilao"
     },
     {
+      "id": "2026-12-13-leilao-virtual-criadores-do-nortao",
+      "title": "Leilão Virtual Criadores do Nortão",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-13T14:00:00-03:00",
+      "mode": "virtual",
+      "city": "Sinop",
+      "uf": "MT",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": "dpUhp4aFb3w",
+      "youtubeChannelUrl": "https://www.youtube.com/@CanalTerravivaYT",
+      "broadcaster": "Terraviva",
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      },
+      "youtubeVideoKind": "leilao"
+    },
+    {
+      "id": "2026-12-13-leilao-leiloboi-virtual-de-corte",
+      "title": "Leilão Leiloboi Virtual de Corte",
+      "auctioneer": "Leiloboi",
+      "kind": "corte",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-13T17:00:00-03:00",
+      "mode": "virtual",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4071",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": "RuralPlay",
+      "source": {
+        "name": "Página do leilão no site da Leiloboi",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4071",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-12-13-leilao-guarita",
       "title": "Leilão Guarita",
       "auctioneer": "Parceria Leilões",
@@ -2027,6 +2737,26 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-14-4910-leilao-cabeceira-machos-correa-da-costa",
+      "title": "4910º Leilão Cabeceira Machos Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-14T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4910-leilao-cabeceira-machos-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4910-leilao-cabeceira-machos-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-14-leilao-confraternizacao-2026-qualidade-total-e-central-pantanal-coxim",
@@ -2118,6 +2848,26 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-15-4911-leilao-cabeceira-femeas-correa-da-costa",
+      "title": "4911º Leilão Cabeceira Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-15T16:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4911-leilao-cabeceira-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4911-leilao-cabeceira-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-15-1-leilao-virtual-apae-cuiaba",
@@ -2249,7 +2999,29 @@
         "url": "https://programaleiloes.com/agenda/leilao/91832-nelore-floc",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "canal"
+      "youtubeVideoKind": "canal",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
+    },
+    {
+      "id": "2026-12-16-4912-leilao-machos-e-femeas-correa-da-costa",
+      "title": "4912º Leilão Machos e Fêmeas Correa da Costa",
+      "auctioneer": "Correa da Costa",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-16T15:00:00-03:00",
+      "mode": "presencial",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://www.correadacosta.com.br/leiloes/4912-leilao-machos-e-femeas-correa-da-costa",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Página do leilão no site da Correa da Costa",
+        "url": "https://www.correadacosta.com.br/leiloes/4912-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2026-12-16-1-leilao-garf-e-amigos",
@@ -2362,7 +3134,9 @@
         "url": "https://www.lancerural.com.br/leiloes/leilao-cascao/",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "canal"
+      "youtubeVideoKind": "canal",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal Rural"
     },
     {
       "id": "2026-12-17-leilao-virtual-parceiros-frigobom",
@@ -2430,6 +3204,48 @@
       "youtubeVideoKind": "leilao"
     },
     {
+      "id": "2026-12-20-leilao-virtual-criadores-de-rondonia",
+      "title": "Leilão Virtual Criadores de Rondônia",
+      "auctioneer": "Estância Bahia Leilões",
+      "kind": "corte",
+      "breeds": [],
+      "startsAt": "2026-12-20T10:00:00-03:00",
+      "mode": "virtual",
+      "city": "Cacoal",
+      "uf": "RO",
+      "officialUrl": "https://estanciabahia.com.br/agenda",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Agenda da Estância Bahia Leilões (horário de Brasília)",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "2026-12-20-leilao-virtual-dorper-sao-miguel-selecao-e-producao",
+      "title": "Leilão Virtual Dorper São Miguel - Seleção e Produção",
+      "auctioneer": "Leilonorte",
+      "kind": "outros",
+      "breeds": [
+        "Dorper"
+      ],
+      "startsAt": "2026-12-20T14:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.leilonorte.com/web/evento/1253/leilao-virtual-dorper-sao-miguel-selecao-e-producao",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Calendário de eventos da Leilonorte",
+        "url": "https://www.leilonorte.com/",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "2026-12-20-programa-de-domingo-leilao-encerramento-de-temporada-2026",
       "title": "Programa de Domingo - Leilão Encerramento de Temporada 2026",
       "auctioneer": "Programa MT / Soma Leilões",
@@ -2449,6 +3265,28 @@
         "collectedAt": "2026-11-28"
       },
       "youtubeVideoKind": "canal"
+    },
+    {
+      "id": "2026-12-20-leilao-leiloboi-virtual-de-corte",
+      "title": "Leilão Leiloboi Virtual de Corte",
+      "auctioneer": "Leiloboi",
+      "kind": "corte",
+      "breeds": [
+        "Nelore"
+      ],
+      "startsAt": "2026-12-20T17:00:00-03:00",
+      "mode": "virtual",
+      "city": "Campo Grande",
+      "uf": "MS",
+      "officialUrl": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4072",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": "RuralPlay",
+      "source": {
+        "name": "Página do leilão no site da Leiloboi",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4072",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2027-01-10-578-leilao-virtual-mb-leiloes",
@@ -2534,7 +3372,29 @@
         "url": "https://www.connectleiloes.com.br/agenda",
         "collectedAt": "2026-11-28"
       },
-      "youtubeVideoKind": "leilao"
+      "youtubeVideoKind": "leilao",
+      "featured": true,
+      "featuredReason": "Ao vivo na TV: Canal do Boi · 2ª edição"
+    },
+    {
+      "id": "2027-01-24-2-leilao-berro-show-verao",
+      "title": "2º Leilão Berro Show Verão",
+      "auctioneer": "Leilonorte",
+      "kind": "outros",
+      "breeds": [],
+      "startsAt": "2027-01-24T14:00:00-03:00",
+      "mode": "virtual",
+      "city": null,
+      "uf": null,
+      "officialUrl": "https://www.leilonorte.com/web/evento/1265/2-leilao-berro-show-verao-assessoria-super-solucoes",
+      "youtubeVideoId": null,
+      "youtubeChannelUrl": null,
+      "broadcaster": null,
+      "source": {
+        "name": "Calendário de eventos da Leilonorte",
+        "url": "https://www.leilonorte.com/",
+        "collectedAt": "2026-11-28"
+      }
     },
     {
       "id": "2027-01-31-581-leilao-virtual-mb-leiloes",

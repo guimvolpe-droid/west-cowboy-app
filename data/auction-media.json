@@ -1,0 +1,1402 @@
+{
+  "updatedAt": "2026-11-28",
+  "media": [
+    {
+      "auctionId": "2026-11-29-leilao-virtual-circuito-matinha-touros-jovens",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-circuito-matinha-touros-jovens.webp",
+      "bannerAspect": 1.0,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25621-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91674-leilao-virtual-circuito-matinha-touros-jovens",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-5-mega-leilao-geracao-de-ouro-terra-brava-jovens-doadoras",
+      "banner": "/img/auctions/2026-11-29-5-mega-leilao-geracao-de-ouro-terra-brava-jovens-doadoras.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25637-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91672-5-mega-leilao-geracao-de-ouro-terra-brava-jovens-doadoras",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-574-leilao-virtual-mb-leiloes",
+      "banner": "/img/auctions/2026-11-29-574-leilao-virtual-mb-leiloes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=574-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-gir-leiteiro-girolando-marques",
+      "banner": "/img/auctions/2026-11-29-leilao-gir-leiteiro-girolando-marques.webp",
+      "bannerAspect": 0.56,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25628-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91795-leilao-gir-leiteiro-girolando-marques",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-reserva-especial-japarandura-ganar-touros",
+      "banner": "/img/auctions/2026-11-29-leilao-reserva-especial-japarandura-ganar-touros.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": "https://www.centralleiloes.com.br/arquivos/Cat%C3%A1logo%20Touros%20Leil%C3%A3o%20Reserva%20Especial%20Japaranduba%20Ganar(1).pdf",
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2541-leilao-reserva-especial-japaranduba-ganar--touros",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-snl-fest-2026",
+      "banner": "/img/auctions/2026-11-29-leilao-snl-fest-2026.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25660-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91675-leilao-snl-fest-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-virtual-criadores-de-colider",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-criadores-de-colider.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-virtual-criadores-do-tocantins",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-criadores-do-tocantins.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-virtual-agro-malaquias-e-convidados",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-agro-malaquias-e-convidados.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-virtual-criadores-de-rondonia",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-criadores-de-rondonia.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-1-leilao-elite-rfa-haras-amigos",
+      "banner": "/img/auctions/2026-11-29-1-leilao-elite-rfa-haras-amigos.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25604-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91696-1-leilao-elite-rfa-haras-amigos",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-7-leilao-capital-do-nortao",
+      "banner": "/img/auctions/2026-11-29-7-leilao-capital-do-nortao.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/7-leilao-capital-do-nortao",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-virtual-eb-corte-vale-do-araguaia",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-eb-corte-vale-do-araguaia.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-virtual-fazenda-elidio-lima-convidados",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-fazenda-elidio-lima-convidados.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91625-leilao-virtual-fazenda-elidio-lima-convidados",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-leiloboi-virtual-de-corte",
+      "banner": "/img/auctions/2026-11-29-leilao-leiloboi-virtual-de-corte.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leiloboi (página do leilão)",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4069",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-leilao-virtual-cabanha-sao-caetano",
+      "banner": "/img/auctions/2026-11-29-leilao-virtual-cabanha-sao-caetano.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25564-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91827-leilao-virtual-cabanha-sao-caetano",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-29-1-leilao-asd-pega",
+      "banner": "/img/auctions/2026-11-29-1-leilao-asd-pega.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://www.connectleiloes.com.br/files/arquivos/1b4cda643bdcac4e537e0de4051cbb73.pdf",
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/796-1-leilao-asd-pega",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-4902-leilao-cabeceira-machos-correa-da-costa",
+      "banner": "/img/auctions/2026-11-30-4902-leilao-cabeceira-machos-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4902-leilao-cabeceira-machos-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-leilao-basca-por-elas",
+      "banner": "/img/auctions/2026-11-30-leilao-basca-por-elas.webp",
+      "bannerAspect": 1.33,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25653-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91858-leilao-basca-por-elas",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-leilao-nelore-parana-especial-final-de-ano-1-dia",
+      "banner": "/img/auctions/2026-11-30-leilao-nelore-parana-especial-final-de-ano-1-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25643-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91838-leilao-nelore-parana-especial-final-de-ano",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-leilao-presencial-de-natal-geo-convidados",
+      "banner": "/img/auctions/2026-11-30-leilao-presencial-de-natal-geo-convidados.webp",
+      "bannerAspect": 0.56,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91870-leilao-presencial-de-natal-geo-convidados",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-leilao-reserva-especial-japarandura-ganar-matrizes",
+      "banner": "/img/auctions/2026-11-30-leilao-reserva-especial-japarandura-ganar-matrizes.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": "https://www.centralleiloes.com.br/arquivos/Cat%C3%A1logo%20Matrizes%20Leil%C3%A3o%20Reserva%20Especial%20Japaranduba%20Ganar.pdf",
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2542-leilao-reserva-especial-japaranduba-ganar--matrizes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-leilao-virtual-quarter-horse-selection",
+      "banner": "/img/auctions/2026-11-30-leilao-virtual-quarter-horse-selection.webp",
+      "bannerAspect": 0.76,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91864-leilao-virtual-quarter-horse-selection",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-leilao-virtual-fazenda-api-etapa-matrizes",
+      "banner": "/img/auctions/2026-11-30-leilao-virtual-fazenda-api-etapa-matrizes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25646-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91677-leilao-virtual-fazenda-api-etapa-matrizes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-11-30-mega-leilao-cpex-2026-edicao-leite-girolando",
+      "banner": "/img/auctions/2026-11-30-mega-leilao-cpex-2026-edicao-leite-girolando.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91873-mega-leilao-cpex-2026-edicao-leite",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-01-4903-leilao-cabeceira-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-01-4903-leilao-cabeceira-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4903-leilao-cabeceira-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-01-leilao-nelore-parana-especial-final-de-ano-2-dia",
+      "banner": "/img/auctions/2026-12-01-leilao-nelore-parana-especial-final-de-ano-2-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25644-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91791-leilao-nelore-parana-especial-final-de-ano",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-01-leilao-fazenda-caruana-virtual",
+      "banner": "/img/auctions/2026-12-01-leilao-fazenda-caruana-virtual.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91840-leilao-fazenda-caruana-virtual",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-01-leilao-katayama-trilogia-tropa-de-servico",
+      "banner": "/img/auctions/2026-12-01-leilao-katayama-trilogia-tropa-de-servico.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": "https://www.centralleiloes.com.br/arquivos/Cat%C3%A1logo%20Tropa%20Leil%C3%A3o%20Katayama%20Trilogia(2).pdf",
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2626-leilao-katayama-trilogia--tropa-de-servico",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-01-leilao-virtual-circuito-matinha-matrizes-paridas",
+      "banner": "/img/auctions/2026-12-01-leilao-virtual-circuito-matinha-matrizes-paridas.webp",
+      "bannerAspect": 1.0,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25624-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91793-leilao-virtual-circuito-matinha-matrizes-paridas",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-01-leilao-virtual-haras-corrego-da-mata-iii-edicao",
+      "banner": "/img/auctions/2026-12-01-leilao-virtual-haras-corrego-da-mata-iii-edicao.webp",
+      "bannerAspect": 1.78,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda de leilões do Canal Terraviva",
+        "url": "https://canalterraviva.uol.com.br/leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-01-mega-leilao-cpex-2026-edicao-leite-gir",
+      "banner": "/img/auctions/2026-12-01-mega-leilao-cpex-2026-edicao-leite-gir.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91874-mega-leilao-cpex-2026-edicao-leite",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-02-4904-leilao-machos-e-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-02-4904-leilao-machos-e-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/490-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-02-leilao-mbs-performance-sale",
+      "banner": "/img/auctions/2026-12-02-leilao-mbs-performance-sale.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91839-leilao-mbs-performance-sale",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-02-leilao-nelore-parana-especial-final-de-ano-3-dia",
+      "banner": "/img/auctions/2026-12-02-leilao-nelore-parana-especial-final-de-ano-3-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25645-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91800-leilao-nelore-parana-especial-final-de-ano",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-02-leilao-katayama-trilogia-bezerras-1-dia",
+      "banner": "/img/auctions/2026-12-02-leilao-katayama-trilogia-bezerras-1-dia.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2627-leilao-katayama-trilogia",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-02-mega-leilao-cpex-2026-edicao-leite-sindi",
+      "banner": "/img/auctions/2026-12-02-mega-leilao-cpex-2026-edicao-leite-sindi.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91875-mega-leilao-cpex-2026-edicao-leite",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-03-4905-leilao-machos-e-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-03-4905-leilao-machos-e-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4905-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-03-leilao-faria-lima-amigos",
+      "banner": "/img/auctions/2026-12-03-leilao-faria-lima-amigos.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91698-leilao-faria-lima-amigos",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-03-leilao-cattoni-origem-selecao-e-futuro",
+      "banner": "/img/auctions/2026-12-03-leilao-cattoni-origem-selecao-e-futuro.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91859-leilao-cattoni-origem-selecao-e-futuro",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-03-leilao-selecao-especial-do-chicao",
+      "banner": "/img/auctions/2026-12-03-leilao-selecao-especial-do-chicao.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91877-leilao-selecao-especial-do-chicao",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-03-2-leilao-salvador-quarter-horse",
+      "banner": "/img/auctions/2026-12-03-2-leilao-salvador-quarter-horse.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91843-2-leilao-salvador-quarter-horse",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-03-leilao-katayama-trilogia-bezerras-2-dia",
+      "banner": "/img/auctions/2026-12-03-leilao-katayama-trilogia-bezerras-2-dia.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2630-leilao-katayama-trilogia",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-03-62-leilao-baby-gir-calciolandia",
+      "banner": "/img/auctions/2026-12-03-62-leilao-baby-gir-calciolandia.webp",
+      "bannerAspect": 0.77,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25659-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91801-62-leilao-baby-gir-calciolandia",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-04-1-leilao-de-embrioes-embryo-select",
+      "banner": "/img/auctions/2026-12-04-1-leilao-de-embrioes-embryo-select.webp",
+      "bannerAspect": 1.33,
+      "catalogUrl": null,
+      "source": {
+        "name": "Lance Rural (página do leilão)",
+        "url": "https://www.lancerural.com.br/leiloes/1o-leilao-de-embrioes-embryo-select/",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-04-3-leilao-de-corte-dos-amigos-dourados-ms",
+      "banner": "/img/auctions/2026-12-04-3-leilao-de-corte-dos-amigos-dourados-ms.webp",
+      "bannerAspect": 0.89,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leiloboi (página do leilão)",
+        "url": "https://leiloboi.com.br/leiloes/3-leilao-de-corte-dos-amigos-dourados-ms-4074",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-04-leilao-raizes-do-futuro",
+      "banner": "/img/auctions/2026-12-04-leilao-raizes-do-futuro.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91803-leilao-raizes-do-futuro",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-04-leilao-virtual-abcz-jovem",
+      "banner": "/img/auctions/2026-12-04-leilao-virtual-abcz-jovem.webp",
+      "bannerAspect": 1.0,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91868-leilao-virtual-abcz-jovem",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-leilao-virtual-chave-de-ouro",
+      "banner": "/img/auctions/2026-12-05-leilao-virtual-chave-de-ouro.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-leilao-virtual-qualidade-total",
+      "banner": "/img/auctions/2026-12-05-leilao-virtual-qualidade-total.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-virtual-qualidade-total-d297",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-1-leilao-encontro-de-genetica-mp-ranch-nelore-wm-convidados",
+      "banner": "/img/auctions/2026-12-05-1-leilao-encontro-de-genetica-mp-ranch-nelore-wm-convidados.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2632-1ao-leilao-encontro-de-genetica--mp-ranch-nelore-wm-convidados",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-2-leilao-nelore-sao-pedro",
+      "banner": "/img/auctions/2026-12-05-2-leilao-nelore-sao-pedro.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91679-2-leilao-nelore-sao-pedro",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-1-leilao-virtual-abs-z",
+      "banner": "/img/auctions/2026-12-05-1-leilao-virtual-abs-z.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91849-1-leilao-virtual-abs-z",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-6-leilao-nelore-arar-convidados",
+      "banner": "/img/auctions/2026-12-05-6-leilao-nelore-arar-convidados.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/793-6-leilao-nelore-arar-convidados",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-leilao-embasados-gir-leiteiro",
+      "banner": "/img/auctions/2026-12-05-leilao-embasados-gir-leiteiro.webp",
+      "bannerAspect": 0.6,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91879-leilao-embasados-gir-leiteiro",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-leilao-rh-ranch-amigos-2026-1-dia",
+      "banner": "/img/auctions/2026-12-05-leilao-rh-ranch-amigos-2026-1-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91842-leilao-rh-ranch-amigos-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-leilao-berro-show-edicao-serrita",
+      "banner": "/img/auctions/2026-12-05-leilao-berro-show-edicao-serrita.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leilonorte (página do leilão)",
+        "url": "https://www.leilonorte.com/web/evento/1258/leilao-berro-show-edicao-serrita",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-05-nelore-fest-2026",
+      "banner": "/img/auctions/2026-12-05-nelore-fest-2026.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91804-nelore-fest-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-genetica-em-evidencia-nelore-bomm",
+      "banner": "/img/auctions/2026-12-06-leilao-genetica-em-evidencia-nelore-bomm.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91851-leilao-genetica-em-evidencia-nelore-bomm",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-virtual-selecao-eliza-empreendimentos",
+      "banner": "/img/auctions/2026-12-06-leilao-virtual-selecao-eliza-empreendimentos.webp",
+      "bannerAspect": 0.56,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91775-leilao-virtual-selecao-eliza-empreendimentos",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-2-mega-leilao-familia-luciano-duarte-convidados",
+      "banner": "/img/auctions/2026-12-06-2-mega-leilao-familia-luciano-duarte-convidados.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=02-mega-leilao-familia-luciano-duarte-e-convidados-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-575-leilao-virtual-mb-leiloes-recinto",
+      "banner": "/img/auctions/2026-12-06-575-leilao-virtual-mb-leiloes-recinto.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=575-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-ceo-genetics-condominio-induberaba-convidados",
+      "banner": "/img/auctions/2026-12-06-leilao-ceo-genetics-condominio-induberaba-convidados.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": "https://www.centralleiloes.com.br/arquivos/Cat%C3%A1logo%20LEIL%C3%83O%20CEO%20GENETICS%20CONDOM%C3%8DNIO%20INDUBERABA%20&%20CONVIDADOS.pdf",
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2633-leilao-ceo-genetics-condominio-induberaba-convidados",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-rh-ranch-amigos-2026-2-dia",
+      "banner": "/img/auctions/2026-12-06-leilao-rh-ranch-amigos-2026-2-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91844-leilao-rh-ranch-amigos-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-virtual-sindi-j-franca",
+      "banner": "/img/auctions/2026-12-06-leilao-virtual-sindi-j-franca.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/782-leilao-virtual-sindi-j.franca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-nelore-mcn",
+      "banner": "/img/auctions/2026-12-06-leilao-nelore-mcn.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-nelore-mcn",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-virtual-fazenda-candelaria",
+      "banner": "/img/auctions/2026-12-06-leilao-virtual-fazenda-candelaria.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91811-leilao-virtual-fazenda-candelaria",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-virtual-genetica-reprodutores-nelore-mammut-renato-perboni",
+      "banner": "/img/auctions/2026-12-06-leilao-virtual-genetica-reprodutores-nelore-mammut-renato-perboni.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-virtual-novilho-precoce-to",
+      "banner": "/img/auctions/2026-12-06-leilao-virtual-novilho-precoce-to.webp",
+      "bannerAspect": 3.69,
+      "catalogUrl": null,
+      "source": {
+        "name": "Agenda do site da Estância Bahia Leilões",
+        "url": "https://estanciabahia.com.br/agenda",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-06-leilao-leiloboi-virtual-de-corte",
+      "banner": "/img/auctions/2026-12-06-leilao-leiloboi-virtual-de-corte.webp",
+      "bannerAspect": 0.83,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leiloboi (página do leilão)",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4070",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-07-4906-leilao-machos-correa-da-costa",
+      "banner": "/img/auctions/2026-12-07-4906-leilao-machos-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4906-leilao-machos-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-07-4-leilao-virtual-fazenda-imperio",
+      "banner": "/img/auctions/2026-12-07-4-leilao-virtual-fazenda-imperio.webp",
+      "bannerAspect": 0.56,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91818-4-leilao-virtual-fazenda-imperio",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-07-conexao-pampa-primavera-ovinos",
+      "banner": "/img/auctions/2026-12-07-conexao-pampa-primavera-ovinos.webp",
+      "bannerAspect": 1.34,
+      "catalogUrl": null,
+      "source": {
+        "name": "Lance Rural (página do leilão)",
+        "url": "https://www.lancerural.com.br/leiloes/conexao-pampa-primavera-ovinos/",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-07-leilao-virtual-nelore-ceip-grupo-dh",
+      "banner": "/img/auctions/2026-12-07-leilao-virtual-nelore-ceip-grupo-dh.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2634-leilao-virtual-nelore-ceip-grupo-dh",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-08-4907-leilao-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-08-4907-leilao-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4907-leilao-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-08-1-leilao-virtual-nelore-xito",
+      "banner": "/img/auctions/2026-12-08-1-leilao-virtual-nelore-xito.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91813-1-leilao-virtual-nelore-xito",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-08-2-leilao-virtual-matrizes-mato-verde",
+      "banner": "/img/auctions/2026-12-08-2-leilao-virtual-matrizes-mato-verde.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91814-2-leilao-virtual-matrizes-mato-verde",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-08-leilao-virtual-touros-farroupilha",
+      "banner": "/img/auctions/2026-12-08-leilao-virtual-touros-farroupilha.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2637-leilao-virtual-touros-farroupilha",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-08-4-leilao-virtual-estancia-sankara",
+      "banner": "/img/auctions/2026-12-08-4-leilao-virtual-estancia-sankara.webp",
+      "bannerAspect": 0.71,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91866-4-leilao-virtual-estancia-sankara",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-08-leilao-super-trinca-nelore-scal-bezerras-e-novilhotas",
+      "banner": "/img/auctions/2026-12-08-leilao-super-trinca-nelore-scal-bezerras-e-novilhotas.webp",
+      "bannerAspect": 0.81,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-super-trica-nelore-scal",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-09-4908-leilao-machos-e-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-09-4908-leilao-machos-e-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4908-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-09-2-leilao-elite-essencia-do-nelore",
+      "banner": "/img/auctions/2026-12-09-2-leilao-elite-essencia-do-nelore.webp",
+      "bannerAspect": 0.56,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91887-2-leilao-elite-essencia-do-nelore",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-09-leilao-gran-reserva-tradicao-azul",
+      "banner": "/img/auctions/2026-12-09-leilao-gran-reserva-tradicao-azul.webp",
+      "bannerAspect": 1.14,
+      "catalogUrl": "https://programaleiloes.com/leilao/download/25652-catalogo-do-leilao-em-pdf",
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91863-leilao-gran-reserva-tradicao-azul",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-09-3-leilao-elo-bh",
+      "banner": "/img/auctions/2026-12-09-3-leilao-elo-bh.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": "https://www.leilonorte.com/images/leilao/001240/pdf/catalogo-001240-27-11-2026_08-52-50.pdf",
+      "source": {
+        "name": "Site da Leilonorte (página do leilão)",
+        "url": "https://www.leilonorte.com/web/evento/1240/3-leilao-elo-bh",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-09-leilao-super-trinca-nelore-scal-novilhotas-e-matrizes",
+      "banner": "/img/auctions/2026-12-09-leilao-super-trinca-nelore-scal-novilhotas-e-matrizes.webp",
+      "bannerAspect": 0.81,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-10-4909-leilao-machos-e-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-10-4909-leilao-machos-e-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4909-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-10-leilao-super-trinca-nelore-scal-machos-jovens",
+      "banner": "/img/auctions/2026-12-10-leilao-super-trinca-nelore-scal-machos-jovens.webp",
+      "bannerAspect": 0.81,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal-e4e3",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-11-leilao-pintado-fest-2026-1-dia",
+      "banner": "/img/auctions/2026-12-11-leilao-pintado-fest-2026-1-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91819-leilao-pintado-fest-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-12-78-leilao-a-pecuaria-nao-para",
+      "banner": "/img/auctions/2026-12-12-78-leilao-a-pecuaria-nao-para.webp",
+      "bannerAspect": 1.34,
+      "catalogUrl": null,
+      "source": {
+        "name": "Lance Rural (página do leilão)",
+        "url": "https://www.lancerural.com.br/leiloes/78o-leilao-a-pecuaria-nao-para/",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-12-161-leilao-fazenda-novo-horizonte",
+      "banner": "/img/auctions/2026-12-12-161-leilao-fazenda-novo-horizonte.webp",
+      "bannerAspect": 0.78,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leiloboi (página do leilão)",
+        "url": "https://leiloboi.com.br/leiloes/161-leilao-fazenda-novo-horizonte-3988",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-12-1-leilao-nelore-imperador-amigos",
+      "banner": "/img/auctions/2026-12-12-1-leilao-nelore-imperador-amigos.webp",
+      "bannerAspect": 0.61,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leilonorte (página do leilão)",
+        "url": "https://www.leilonorte.com/web/evento/1245/1-leilao-nelore-imperador-amigos",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-12-22-leilao-virtual-nelore-ceia-2026",
+      "banner": "/img/auctions/2026-12-12-22-leilao-virtual-nelore-ceia-2026.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91820-22-leilao-virtual-nelore-ceia-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-12-leilao-pintado-fest-2026-2-dia",
+      "banner": "/img/auctions/2026-12-12-leilao-pintado-fest-2026-2-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91824-leilao-pintado-fest-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-12-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados-1-etapa",
+      "banner": "/img/auctions/2026-12-12-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados-1-etapa.webp",
+      "bannerAspect": 0.74,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/801-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-12-leilao-de-touros-colonial",
+      "banner": "/img/auctions/2026-12-12-leilao-de-touros-colonial.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91892-leilao-de-touros-colonial",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-ii-leilao-conexao-genetica-e-amigos",
+      "banner": "/img/auctions/2026-12-13-ii-leilao-conexao-genetica-e-amigos.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91826-ii-leilao-conexao-genetica-e-amigos",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-leilao-pintado-fest-2026-3-dia",
+      "banner": "/img/auctions/2026-12-13-leilao-pintado-fest-2026-3-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91825-leilao-pintado-fest-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
+      "banner": "/img/auctions/2026-12-13-leilao-virtual-de-liquidacao-fazenda-nova-esperanca.webp",
+      "bannerAspect": 0.56,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91901-leilao-virtual-de-liquidacao-fazenda-nova-esperanca",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-576-leilao-virtual-mb-leiloes",
+      "banner": "/img/auctions/2026-12-13-576-leilao-virtual-mb-leiloes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=576-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-4-leilao-tropa-nova-aurora-amigos",
+      "banner": "/img/auctions/2026-12-13-4-leilao-tropa-nova-aurora-amigos.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91846-4-leilao-tropa-nova-aurora-amigos",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-5-leilao-fazenda-sayonara-convidados-edicao-reservas",
+      "banner": "/img/auctions/2026-12-13-5-leilao-fazenda-sayonara-convidados-edicao-reservas.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/783-5-leilao-fazenda-sayonara-convidados-edicao-reservas",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-leilao-criadores-de-nova-canaa-do-norte",
+      "banner": "/img/auctions/2026-12-13-leilao-criadores-de-nova-canaa-do-norte.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-criadores-de-nova-canaa-do-norte",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-13-leilao-leiloboi-virtual-de-corte",
+      "banner": "/img/auctions/2026-12-13-leilao-leiloboi-virtual-de-corte.webp",
+      "bannerAspect": 0.83,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leiloboi (página do leilão)",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4071",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-14-4910-leilao-cabeceira-machos-correa-da-costa",
+      "banner": "/img/auctions/2026-12-14-4910-leilao-cabeceira-machos-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4910-leilao-cabeceira-machos-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-14-leilao-confraternizacao-2026-qualidade-total-e-central-pantanal-coxim",
+      "banner": "/img/auctions/2026-12-14-leilao-confraternizacao-2026-qualidade-total-e-central-pantanal-coxim.webp",
+      "bannerAspect": 1.48,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Central Leilões (página do leilão)",
+        "url": "https://www.centralleiloes.com.br/leilao-2642-leilao-confraternizacao-2026--leilao-virtual-qualidade-total-e-leilao-central-pantanal-coxim",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-14-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados-2-etapa",
+      "banner": "/img/auctions/2026-12-14-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados-2-etapa.webp",
+      "bannerAspect": 0.74,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/802-leilao-fazenda-fortaleza-tania-cristina-carvalho-e-convidados",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-14-leilao-virtual-nelore-ibaneis-1-dia",
+      "banner": "/img/auctions/2026-12-14-leilao-virtual-nelore-ibaneis-1-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91829-leilao-virtual-nelore-ibaneis",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-15-4911-leilao-cabeceira-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-15-4911-leilao-cabeceira-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4911-leilao-cabeceira-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-15-1-leilao-virtual-apae-cuiaba",
+      "banner": "/img/auctions/2026-12-15-1-leilao-virtual-apae-cuiaba.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=01-leilao-virtual-apae-cuiaba-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-15-41-leilao-virtual-maab-fazenda-mula-preta",
+      "banner": "/img/auctions/2026-12-15-41-leilao-virtual-maab-fazenda-mula-preta.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/800-41-leilao-virtual-maab-fazenda-mula-preta",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-15-leilao-virtual-nelore-ibaneis-2-dia",
+      "banner": "/img/auctions/2026-12-15-leilao-virtual-nelore-ibaneis-2-dia.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91831-leilao-virtual-nelore-ibaneis",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-15-2-leilao-garf-poneis",
+      "banner": "/img/auctions/2026-12-15-2-leilao-garf-poneis.webp",
+      "bannerAspect": 1.61,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91828-2-leilao-garf-poneis",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-15-remate-gado-geral-tb-especial-de-natal",
+      "banner": "/img/auctions/2026-12-15-remate-gado-geral-tb-especial-de-natal.webp",
+      "bannerAspect": 1.34,
+      "catalogUrl": null,
+      "source": {
+        "name": "Lance Rural (página do leilão)",
+        "url": "https://www.lancerural.com.br/leiloes/remate-gado-geral-tb-especial-de-natal/",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-16-4912-leilao-machos-e-femeas-correa-da-costa",
+      "banner": "/img/auctions/2026-12-16-4912-leilao-machos-e-femeas-correa-da-costa.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Corrêa da Costa Leilões (página do leilão)",
+        "url": "https://www.correadacosta.com.br/leiloes/4912-leilao-machos-e-femeas-correa-da-costa",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-16-1-leilao-garf-e-amigos",
+      "banner": "/img/auctions/2026-12-16-1-leilao-garf-e-amigos.webp",
+      "bannerAspect": 1.61,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91890-1-leilao-garf-e-amigos",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-17-6-leilao-nelore-bank-matrizes",
+      "banner": "/img/auctions/2026-12-17-6-leilao-nelore-bank-matrizes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91835-6-leilao-nelore-bank-matrizes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-17-leilao-virtual-parceiros-frigobom",
+      "banner": "/img/auctions/2026-12-17-leilao-virtual-parceiros-frigobom.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "ArrobaPlay (página do leilão)",
+        "url": "https://arrobaplay.com/leiloes/leilao-virtual-parceiros-frigobom",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-20-577-leilao-virtual-mb-leiloes",
+      "banner": "/img/auctions/2026-12-20-577-leilao-virtual-mb-leiloes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=577-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-20-leilao-virtual-dorper-sao-miguel-selecao-e-producao",
+      "banner": "/img/auctions/2026-12-20-leilao-virtual-dorper-sao-miguel-selecao-e-producao.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leilonorte (página do leilão)",
+        "url": "https://www.leilonorte.com/web/evento/1253/leilao-virtual-dorper-sao-miguel-selecao-e-producao",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-20-programa-de-domingo-leilao-encerramento-de-temporada-2026",
+      "banner": "/img/auctions/2026-12-20-programa-de-domingo-leilao-encerramento-de-temporada-2026.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Programa Leilões (página do leilão)",
+        "url": "https://programaleiloes.com/agenda/leilao/91883-programa-de-domingo-leilao-encerramento-de-temporada-2026",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2026-12-20-leilao-leiloboi-virtual-de-corte",
+      "banner": "/img/auctions/2026-12-20-leilao-leiloboi-virtual-de-corte.webp",
+      "bannerAspect": 0.83,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leiloboi (página do leilão)",
+        "url": "https://leiloboi.com.br/leiloes/leilao-leiloboi-virtual-de-corte-4072",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2027-01-10-578-leilao-virtual-mb-leiloes",
+      "banner": "/img/auctions/2027-01-10-578-leilao-virtual-mb-leiloes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=578-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2027-01-17-579-leilao-virtual-mb-leiloes",
+      "banner": "/img/auctions/2027-01-17-579-leilao-virtual-mb-leiloes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=579-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2027-01-24-580-leilao-virtual-mb-leiloes",
+      "banner": "/img/auctions/2027-01-24-580-leilao-virtual-mb-leiloes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=580-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2027-01-24-2-leilao-nelore-pintado-da-ca-vai-pintar-bonito",
+      "banner": "/img/auctions/2027-01-24-2-leilao-nelore-pintado-da-ca-vai-pintar-bonito.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Connect Leilões (página do leilão)",
+        "url": "https://www.connectleiloes.com.br/agenda/leilao/768-2-leilao-nelore-pintado-da-ca-vai-pintar-bonito",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2027-01-24-2-leilao-berro-show-verao",
+      "banner": "/img/auctions/2027-01-24-2-leilao-berro-show-verao.webp",
+      "bannerAspect": 0.75,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da Leilonorte (página do leilão)",
+        "url": "https://www.leilonorte.com/web/evento/1265/2-leilao-berro-show-verao",
+        "collectedAt": "2026-11-28"
+      }
+    },
+    {
+      "auctionId": "2027-01-31-581-leilao-virtual-mb-leiloes",
+      "banner": "/img/auctions/2027-01-31-581-leilao-virtual-mb-leiloes.webp",
+      "bannerAspect": 0.8,
+      "catalogUrl": null,
+      "source": {
+        "name": "Site da MB Leilões (página do leilão)",
+        "url": "https://www.mbleiloes.com.br/leilao?leilao=581-leilao-virtual-mb-leiloes",
+        "collectedAt": "2026-11-28"
+      }
+    }
+  ]
+}
