@@ -4,11 +4,11 @@
  *   fetched (header x-wc-fetched-at) so the app can show "dado de DD/MM" when offline.
  * - Other origins (YouTube, Open-Meteo): untouched (network only).
  */
-const VERSION = '11190e5687';
+const VERSION = '2ccd179804';
 const SHELL_CACHE = 'wc-shell-' + VERSION;
 const DATA_CACHE = 'wc-data-v1';
 const IMG_CACHE = 'wc-img-v1';
-const PRECACHE = ["./","assets/index-Cie3gEpb.js","assets/index-lTesJWar.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
+const PRECACHE = ["./","assets/index-LSULnOZJ.js","assets/index-B0weX1aM.css","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","manifest.webmanifest","robots.txt"];
 const DATA_FILES = ["data/auction-media.json","data/auctions.json","data/lots.json","data/news.json","data/own-auctions.json","data/products.json","data/properties.json","data/quotes.json"];
 const MATCH = { ignoreSearch: true, ignoreVary: true };
 const SCOPE = self.registration.scope;

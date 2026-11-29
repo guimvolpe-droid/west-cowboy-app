@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "news": [
+    {
+      "id": "2026-11-29-boi-gordo-398-demanda-dezembro",
+      "title": "Boi gordo chega a R$ 398,20 em SP e testa a força da demanda em dezembro",
+      "summary": "O indicador Cepea da arroba em São Paulo subiu R$ 3 na semana e chegou a R$ 398,20, mas o ritmo de compra dos frigoríficos e a venda de carne devem pesar nas negociações de dezembro.",
+      "publishedAt": "2026-11-29",
+      "outlet": "Compre Rural",
+      "url": "https://www.comprerural.com/boi-gordo-398-20-arroba-sao-paulo-dezembro/",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
     {
       "id": "2026-11-28-boi-gordo-recorde-semana",
       "title": "Preço do boi gordo encerra a semana com novo recorde",
@@ -8,7 +18,38 @@
       "publishedAt": "2026-11-28",
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/preco-do-boi-gordo-encerra-a-semana-com-novo-recorde.ghtml",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-28-chuva-forte-domingo-alerta",
+      "title": "Chuva forte no domingo (29) põe três estados em alerta; veja o risco de granizo",
+      "summary": "Há aviso de perigo por acumulado de chuva neste domingo em partes de SP, MG e RJ, e a Defesa Civil gaúcha prevê temporais isolados com ventos acima de 70 km/h.",
+      "publishedAt": "2026-11-28",
+      "outlet": "Compre Rural",
+      "url": "https://www.comprerural.com/chuva-forte-no-domingo-29-novembro-alerta/",
+      "collectedAt": "2026-11-29",
+      "category": "clima"
+    },
+    {
+      "id": "2026-11-28-antimicrobianos-ue-saude-animal",
+      "title": "Limitação a antimicrobianos na UE deve mudar estratégia para saúde animal no Brasil",
+      "summary": "Com a União Europeia restringindo antimicrobianos na pecuária, empresas de saúde animal apostam em prevenção, com suplementos e probióticos, o que deve chegar também ao manejo no Brasil.",
+      "publishedAt": "2026-11-28",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/feiras/noticia/2026/11/limitacao-a-antimicrobianos-na-ue-deve-mudar-estrategia-para-saude-animal-no-brasil.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "sanidade"
+    },
+    {
+      "id": "2026-11-28-senepol-embrioes-equador",
+      "title": "Exportação inédita leva genética de Senepol brasileiro criado 'à sombra' ao Equador",
+      "summary": "Uma fazenda de Colina (SP) vai fornecer 100 embriões para o primeiro embarque oficial de genética Senepol do Brasil, com destino ao Equador.",
+      "publishedAt": "2026-11-28",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/exportacao-inedita-leva-genetica-de-senepol-brasileiro-criado-a-sombra-ao-equador.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "exportacao"
     },
     {
       "id": "2026-11-27-boi-china-400-sp",
@@ -17,34 +58,8 @@
       "publishedAt": "2026-11-27",
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/boi-china-de-r-400-agora-e-referencia-no-mercado-de-sp/",
-      "collectedAt": "2026-11-28"
-    },
-    {
-      "id": "2026-11-24-bezerro-8-85-arrobas",
-      "title": "Bezerro custa 8,85 arrobas de boi gordo e histórico acende alerta para reposição em dezembro",
-      "summary": "Levantamento com dados do Cepea e da B3 mostra que comprar um bezerro exige 8,85 arrobas de boi gordo, troca melhor que há um ano mas ainda acima da média histórica, o que pede cautela na reposição.",
-      "publishedAt": "2026-11-24",
-      "outlet": "Notícias Agrícolas",
-      "url": "https://www.noticiasagricolas.com.br/noticias/boi/431880-bezerro-custa-8-85-arrobas-de-boi-gordo-e-historico-acende-alerta-para-reposicao-em-dezembro.html",
-      "collectedAt": "2026-11-28"
-    },
-    {
-      "id": "2026-11-26-cepea-boi-femeas-ciclo",
-      "title": "Boi/Cepea: Diferença de preços entre boi gordo e fêmeas sinaliza mudanças no ciclo pecuário",
-      "summary": "O Cepea aponta que, em novembro, a arroba da novilha está cerca de R$ 21 abaixo da do boi e a da vaca quase R$ 35 abaixo em SP, sinal de que o pecuarista está segurando fêmeas para recompor o rebanho.",
-      "publishedAt": "2026-11-26",
-      "outlet": "Notícias Agrícolas",
-      "url": "https://www.noticiasagricolas.com.br/noticias/boi/431984-boi-cepea-diferenca-de-precos-entre-boi-gordo-e-femeas-sinaliza-mudancas-no-ciclo-pecuario.html",
-      "collectedAt": "2026-11-28"
-    },
-    {
-      "id": "2026-11-26-mapa-mre-nota-macron",
-      "title": "Declarações do Presidente da França sobre as carnes brasileiras",
-      "summary": "Em nota conjunta, o Ministério da Agricultura e o Itamaraty rebateram a fala de Emmanuel Macron que chamou a carne brasileira de “dopada”, lembrando que o Brasil exporta carnes para 177 mercados.",
-      "publishedAt": "2026-11-26",
-      "outlet": "Ministério da Agricultura e Pecuária (MAPA)",
-      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/declaracoes-do-presidente-da-franca-sobre-as-carnes-brasileiras",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
     },
     {
       "id": "2026-11-27-reino-unido-carne-bovina",
@@ -53,25 +68,8 @@
       "publishedAt": "2026-11-27",
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/reino-unido-considera-proibir-a-importacao-de-carne-bovina-brasileira-diz-jornal/",
-      "collectedAt": "2026-11-28"
-    },
-    {
-      "id": "2026-11-26-exportacao-vietna",
-      "title": "Exportações brasileiras de carne bovina para o Vietnã quase quadruplicam em 2026",
-      "summary": "De janeiro a outubro, o Brasil embarcou 12,48 mil toneladas de carne bovina para o Vietnã, alta de quase 265% sobre o mesmo período de 2025, segundo a Agrifatto com dados do MDIC.",
-      "publishedAt": "2026-11-26",
-      "outlet": "Portal DBO",
-      "url": "https://portaldbo.com.br/exportacoes-brasileiras-de-carne-bovina-para-o-vietna-quase-quadruplicam-em-2026/",
-      "collectedAt": "2026-11-28"
-    },
-    {
-      "id": "2026-11-25-mt-declaracao-rebanho",
-      "title": "Produtores rurais têm até o dia 10 de dezembro para atualizar declaração de rebanhos",
-      "summary": "Em Mato Grosso, a atualização obrigatória do rebanho no Indea vai até 10 de dezembro e pode ser feita pela internet ou em uma das unidades do órgão.",
-      "publishedAt": "2026-11-25",
-      "outlet": "Notícias Agrícolas",
-      "url": "https://www.noticiasagricolas.com.br/noticias/boi/431962-produtores-rurais-tem-ate-o-dia-10-de-dezembro-para-atualizar-declaracao-de-rebanhos.html",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "exportacao"
     },
     {
       "id": "2026-11-27-aftosa-banvaco",
@@ -80,16 +78,8 @@
       "publishedAt": "2026-11-27",
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/aftosa-banvaco-prepara-escudo-de-protecao/",
-      "collectedAt": "2026-11-28"
-    },
-    {
-      "id": "2026-11-26-porto-murtinho-chuva",
-      "title": "Novas chuvas voltam a isolar Porto Murtinho (MS) e agravam situação nas fazendas de gado",
-      "summary": "Depois de mais de 350 mm em três dias, nova chuva forte voltou a cortar acessos em Porto Murtinho (MS), e o sindicato rural relata morte de animais e gado ilhado.",
-      "publishedAt": "2026-11-26",
-      "outlet": "Globo Rural",
-      "url": "https://globorural.globo.com/clima/noticia/2026/11/novas-chuvas-voltam-a-isolar-porto-murtinho-ms-e-agravam-situacao-nas-fazendas-de-gado.ghtml",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "sanidade"
     },
     {
       "id": "2026-11-27-chuva-fim-de-semana",
@@ -98,7 +88,8 @@
       "publishedAt": "2026-11-27",
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/11/final-de-semana-sera-de-chuva-em-grande-parte-do-brasil.ghtml",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "clima"
     },
     {
       "id": "2026-11-27-credito-mata-mata-tcu",
@@ -107,7 +98,8 @@
       "publishedAt": "2026-11-27",
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/credito-e-investimento/noticia/2026/11/sem-prorrogacao-credito-fica-ainda-mais-caro-ao-produtor-aponta-tcu.ghtml",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "politica"
     },
     {
       "id": "2026-11-27-leilao-reposicao-dom-pedrito",
@@ -116,7 +108,8 @@
       "publishedAt": "2026-11-27",
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/reposicao-no-rs-bovinos-de-corte-a-media-de-r-4-747-cab-em-dom-pedrito/",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "leiloes"
     },
     {
       "id": "2026-11-27-mla-iq-inteligencia-artificial",
@@ -125,7 +118,8 @@
       "publishedAt": "2026-11-27",
       "outlet": "BeefPoint",
       "url": "https://beefpoint.com.br/australia-lanca-inteligencia-artificial-que-responde-a-duvidas-de-pecuaristas-com-base-em-pesquisas-cientificas/",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "tecnologia"
     },
     {
       "id": "2026-11-27-reducao-marca-a-fogo",
@@ -134,7 +128,268 @@
       "publishedAt": "2026-11-27",
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/select_post/projeto-de-reducao-da-marca-a-fogo-no-gado-ganha-escala-no-brasil/",
-      "collectedAt": "2026-11-28"
+      "collectedAt": "2026-11-29",
+      "category": "tecnologia"
+    },
+    {
+      "id": "2026-11-27-itau-bba-oferta-boi-2027",
+      "title": "Menor oferta de gado deve sustentar preços firmes para o boi em 2027",
+      "summary": "O Itaú BBA prevê nova queda de cerca de 3% na produção de carne bovina em 2027, com retenção de fêmeas e reposição cara mantendo a arroba do boi gordo em alta.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/menor-oferta-de-gado-deve-sustentar-precos-firmes-para-o-boi-em-2027.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-27-reposicao-sp-bezerro-caro",
+      "title": "Bezerro caro e boi magro escasso desafiam pecuaristas em SP",
+      "summary": "Um leiloeiro rural ouvido pela DBO conta que bezerros de sete a oito arrobas saem entre R$ 17 e R$ 20 o quilo em SP e que falta boi magro para quem recria e termina.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/bezerro-caro-e-boi-magro-escasso-desafiam-pecuaristas-em-sp/",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-27-bezerro-ms-3677",
+      "title": "Boi gordo segue firme e bezerro chega a R$ 3.677 em MS",
+      "summary": "Em novembro, o indicador Cepea do boi gordo acumula alta de 1,74% e o do bezerro em Mato Grosso do Sul sobe 2,92%, chegando a R$ 3.677 por cabeça.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/boi-gordo-segue-firme-e-bezerro-chega-a-r-3-677-em-ms/",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-27-ia-confinamento-campanario",
+      "title": "Fazenda brasileira testa IA no confinamento de bois e projeta economia de R$ 2 milhões",
+      "summary": "Um confinamento para 15 mil bois em Laguna Carapã (MS) testou drones e inteligência artificial que apontam a hora certa de abate para gastar menos com ração.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Compre Rural",
+      "url": "https://www.comprerural.com/fazenda-brasileira-testa-ia-no-confinamento-de-bois-e-projeta-economia-de-r-2-milhoes/",
+      "collectedAt": "2026-11-29",
+      "category": "tecnologia"
+    },
+    {
+      "id": "2026-11-27-nottus-chuva-dezembro",
+      "title": "Nottus: dezembro deve ter chuva acima da média no Sul, em SP e em MS",
+      "summary": "A empresa de meteorologia Nottus prevê chuva acima da média em dezembro no Sul, em São Paulo e em Mato Grosso do Sul, com acumulados maiores de novo em janeiro.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Compre Rural",
+      "url": "https://www.comprerural.com/nottus-dezembro-deve-ter-chuva-acima-da-media-no-sul-em-sp-e-em-ms/",
+      "collectedAt": "2026-11-29",
+      "category": "clima"
+    },
+    {
+      "id": "2026-11-27-macron-criadores-contestam",
+      "title": "Criadores de bovinos contestam declaração de Macron sobre carne brasileira ‘dopada’",
+      "summary": "A Associação Brasileira de Angus e a Febrac chamaram de infundada a fala do presidente francês e lembraram que a carne brasileira atende às regras dos países que a compram.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/criadores-de-bovinos-contestam-declaracao-de-macron-sobre-carne-brasileira-dopada.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "politica"
+    },
+    {
+      "id": "2026-11-27-leilao-embrioes-texas-longhorn",
+      "title": "Brasil terá leilão de embriões de vaca Texas Longhorn que quebrou recorde",
+      "summary": "Uma vaca Texas Longhorn de criador paranaense, com chifres de 2,47 metros, gerou 170 embriões viáveis em três coletas, e parte dessa genética vai a leilão no Brasil.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/brasil-tera-leilao-de-embrioes-de-vaca-texas-longhorn-que-quebrou-recorde.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "leiloes"
+    },
+    {
+      "id": "2026-11-27-simental-campeoes-2026",
+      "title": "Nacional Simental, Simbrasil e Simlandês define campeões de 2026",
+      "summary": "A exposição nacional das raças, feita on-line com quase 200 animais de 31 expositores, entrega os prêmios e faz leilão de genética neste sábado (28/11) em São Paulo.",
+      "publishedAt": "2026-11-27",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/nacional-simental-simbrasil-e-simlandes-define-campeoes-de-2026/",
+      "collectedAt": "2026-11-29",
+      "category": "eventos"
+    },
+    {
+      "id": "2026-11-26-cepea-boi-femeas-ciclo",
+      "title": "Boi/Cepea: Diferença de preços entre boi gordo e fêmeas sinaliza mudanças no ciclo pecuário",
+      "summary": "O Cepea aponta que, em novembro, a arroba da novilha está cerca de R$ 21 abaixo da do boi e a da vaca quase R$ 35 abaixo em SP, sinal de que o pecuarista está segurando fêmeas para recompor o rebanho.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Notícias Agrícolas",
+      "url": "https://www.noticiasagricolas.com.br/noticias/boi/431984-boi-cepea-diferenca-de-precos-entre-boi-gordo-e-femeas-sinaliza-mudancas-no-ciclo-pecuario.html",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-26-mapa-mre-nota-macron",
+      "title": "Declarações do Presidente da França sobre as carnes brasileiras",
+      "summary": "Em nota conjunta, o Ministério da Agricultura e o Itamaraty rebateram a fala de Emmanuel Macron que chamou a carne brasileira de “dopada”, lembrando que o Brasil exporta carnes para 177 mercados.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Ministério da Agricultura e Pecuária (MAPA)",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/declaracoes-do-presidente-da-franca-sobre-as-carnes-brasileiras",
+      "collectedAt": "2026-11-29",
+      "category": "politica"
+    },
+    {
+      "id": "2026-11-26-exportacao-vietna",
+      "title": "Exportações brasileiras de carne bovina para o Vietnã quase quadruplicam em 2026",
+      "summary": "De janeiro a outubro, o Brasil embarcou 12,48 mil toneladas de carne bovina para o Vietnã, alta de quase 265% sobre o mesmo período de 2025, segundo a Agrifatto com dados do MDIC.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/exportacoes-brasileiras-de-carne-bovina-para-o-vietna-quase-quadruplicam-em-2026/",
+      "collectedAt": "2026-11-29",
+      "category": "exportacao"
+    },
+    {
+      "id": "2026-11-26-porto-murtinho-chuva",
+      "title": "Novas chuvas voltam a isolar Porto Murtinho (MS) e agravam situação nas fazendas de gado",
+      "summary": "Depois de mais de 350 mm em três dias, nova chuva forte voltou a cortar acessos em Porto Murtinho (MS), e o sindicato rural relata morte de animais e gado ilhado.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/clima/noticia/2026/11/novas-chuvas-voltam-a-isolar-porto-murtinho-ms-e-agravam-situacao-nas-fazendas-de-gado.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "clima"
+    },
+    {
+      "id": "2026-11-26-oferta-curta-consumo-abates",
+      "title": "Boi gordo: oferta curta sustenta arroba, mas consumo limita abates",
+      "summary": "Segundo o Bom Dia do Boi Cepea, a falta de animais rendeu altas de até R$ 10 por arroba em algumas praças, enquanto em outras a venda fraca de carne segurou os negócios.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/boi-gordo-oferta-curta-sustenta-arroba-mas-consumo-limita-abates/",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-26-mt-carne-2036",
+      "title": "Mato Grosso deve produzir 15% mais carne bovina até 2036, com ganhos de produtividade e mudanças no perfil dos abates",
+      "summary": "Projeções do Imea apontam que Mato Grosso chegará a 2,25 milhões de toneladas de carne bovina em 2036, com a produção por animal crescendo mais que o número de abates.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Notícias Agrícolas",
+      "url": "https://www.noticiasagricolas.com.br/noticias/boi/432041-mato-grosso-deve-produzir-15-mais-carne-bovina-ate-2036-com-ganhos-de-produtividade-e-mudancas-no-perfil-dos-abates.html",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-26-bicheira-eua",
+      "title": "Avanço da bicheira nos EUA adiciona riscos à recuperação do rebanho bovino",
+      "summary": "Os Estados Unidos já somam 179 casos confirmados de bicheira, a maior parte no Texas, o que pode encarecer o manejo e prolongar a falta de gado por lá.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Notícias Agrícolas",
+      "url": "https://www.noticiasagricolas.com.br/noticias/boi/432034-avanco-da-bicheira-nos-eua-adiciona-riscos-a-recuperacao-do-rebanho-bovino.html",
+      "collectedAt": "2026-11-29",
+      "category": "sanidade"
+    },
+    {
+      "id": "2026-11-26-ciclone-inmet-alerta",
+      "title": "Ciclone ganha força e INMET alerta para chuva de 100 mm e rajadas de 100 km/h",
+      "summary": "O INMET emitiu alerta laranja para 1.278 municípios do Sudeste e do Centro-Oeste, com chuva de até 100 mm e ventos de até 100 km/h na quinta-feira (26).",
+      "publishedAt": "2026-11-26",
+      "outlet": "Compre Rural",
+      "url": "https://www.comprerural.com/alerta-laranja-inmet-ciclone-quinta-26-novembro/",
+      "collectedAt": "2026-11-29",
+      "category": "clima"
+    },
+    {
+      "id": "2026-11-26-mapa-aberturas-mercado",
+      "title": "Abertura de mercado agropecuário para o Brasil no Irã, na Nicarágua, no Peru e em São Cristóvão e Névis",
+      "summary": "O governo fechou acordos sanitários com quatro países, entre eles a liberação de carnes e miúdos bovinos para São Cristóvão e Névis, e soma 733 mercados abertos desde 2023.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Ministério da Agricultura e Pecuária (MAPA)",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-ira-na-nicaragua-no-peru-e-em-sao-cristovao-e-nevis",
+      "collectedAt": "2026-11-29",
+      "category": "exportacao"
+    },
+    {
+      "id": "2026-11-26-seguro-rural-workshop",
+      "title": "Workshop do Seguro Rural apresenta resultados e perspectivas para 2027",
+      "summary": "O Ministério da Agricultura reuniu governo, seguradoras e entidades do agro para fazer o balanço do seguro rural em 2026 e discutir a nova lei e os planos para 2027.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Ministério da Agricultura e Pecuária (MAPA)",
+      "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027",
+      "collectedAt": "2026-11-29",
+      "category": "politica"
+    },
+    {
+      "id": "2026-11-26-boi-europa-aditivos",
+      "title": "Boi Europa impulsiona mercado de aditivos naturais na pecuária",
+      "summary": "As restrições europeias a antimicrobianos levam empresas a ampliar a oferta de aditivos naturais para a dieta do gado, de olho na volta das exportações de carne à Europa.",
+      "publishedAt": "2026-11-26",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/select_post/boi-europa-impulsiona-mercado-de-aditivos-naturais-na-pecuaria/",
+      "collectedAt": "2026-11-29",
+      "category": "tecnologia"
+    },
+    {
+      "id": "2026-11-25-mt-declaracao-rebanho",
+      "title": "Produtores rurais têm até o dia 10 de dezembro para atualizar declaração de rebanhos",
+      "summary": "Em Mato Grosso, a atualização obrigatória do rebanho no Indea vai até 10 de dezembro e pode ser feita pela internet ou em uma das unidades do órgão.",
+      "publishedAt": "2026-11-25",
+      "outlet": "Notícias Agrícolas",
+      "url": "https://www.noticiasagricolas.com.br/noticias/boi/431962-produtores-rurais-tem-ate-o-dia-10-de-dezembro-para-atualizar-declaracao-de-rebanhos.html",
+      "collectedAt": "2026-11-29",
+      "category": "sanidade"
+    },
+    {
+      "id": "2026-11-25-touros-leiloes-sc",
+      "title": "Levantamento atualiza preços médios de touros em leilões de Santa Catarina",
+      "summary": "O grupo de melhoramento genético da Udesc publicou a atualização das médias de preço dos touros vendidos em leilões catarinenses.",
+      "publishedAt": "2026-11-25",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/levantamento-atualiza-precos-medios-de-touros-em-leiloes-de-santa-catarina/",
+      "collectedAt": "2026-11-29",
+      "category": "leiloes"
+    },
+    {
+      "id": "2026-11-24-bezerro-8-85-arrobas",
+      "title": "Bezerro custa 8,85 arrobas de boi gordo e histórico acende alerta para reposição em dezembro",
+      "summary": "Levantamento com dados do Cepea e da B3 mostra que comprar um bezerro exige 8,85 arrobas de boi gordo, troca melhor que há um ano mas ainda acima da média histórica, o que pede cautela na reposição.",
+      "publishedAt": "2026-11-24",
+      "outlet": "Notícias Agrícolas",
+      "url": "https://www.noticiasagricolas.com.br/noticias/boi/431880-bezerro-custa-8-85-arrobas-de-boi-gordo-e-historico-acende-alerta-para-reposicao-em-dezembro.html",
+      "collectedAt": "2026-11-29",
+      "category": "mercado"
+    },
+    {
+      "id": "2026-11-24-ue-adia-decisao-ministro",
+      "title": "Ministro fala em 'indignação' após UE adiar decisão sobre compra de carnes e mel do Brasil",
+      "summary": "A União Europeia adiou a decisão de voltar a comprar carne de aves e mel do Brasil e pediu mais dados sobre o controle de antimicrobianos, o que irritou o ministro André de Paula.",
+      "publishedAt": "2026-11-24",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/pecuaria/noticia/2026/11/ministro-fala-em-indignacao-apos-ue-adiar-decisao-sobre-compra-de-carnes-e-mel-do-brasil.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "exportacao"
+    },
+    {
+      "id": "2026-11-24-netolandia-comitiva-chinesa",
+      "title": "Maior fazenda de terminação intensiva a pasto do País recebe comitiva chinesa",
+      "summary": "Empresários chineses visitaram em Tangará da Serra (MT) a maior fazenda de terminação intensiva a pasto do país, que comporta 85 mil bois ao mesmo tempo.",
+      "publishedAt": "2026-11-24",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/maior-fazenda-de-terminacao-intensiva-a-pasto-do-pais-recebe-comitiva-chinesa/",
+      "collectedAt": "2026-11-29",
+      "category": "exportacao"
+    },
+    {
+      "id": "2026-11-24-angus-ultrablack-rankings",
+      "title": "Angus e Ultrablack: associação divulga resultados dos rankings de 2026",
+      "summary": "A Associação Brasileira de Angus divulgou os rankings nacional e estaduais de expositores de 2026, que pela primeira vez incluem a raça Ultrablack.",
+      "publishedAt": "2026-11-24",
+      "outlet": "Portal DBO",
+      "url": "https://portaldbo.com.br/angus-e-ultrablack-associacao-divulga-resultados-dos-rankings-de-2026/",
+      "collectedAt": "2026-11-29",
+      "category": "eventos"
+    },
+    {
+      "id": "2026-11-23-pbr-ceara-cladson",
+      "title": "Cladson Rodolfo vence primeira etapa da PBR no Ceará",
+      "summary": "O peão paulista ganhou a etapa de Aquiraz (CE) da liga brasileira de montaria em touros, a última do ano numa temporada que termina em Barretos em 2027.",
+      "publishedAt": "2026-11-23",
+      "outlet": "Globo Rural",
+      "url": "https://globorural.globo.com/cultura/noticia/2026/11/cladson-rodolfo-vence-primeira-etapa-da-pbr-no-ceara.ghtml",
+      "collectedAt": "2026-11-29",
+      "category": "eventos"
     }
   ]
 }
