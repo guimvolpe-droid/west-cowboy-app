@@ -9,7 +9,11 @@
       "outlet": "Compre Rural",
       "url": "https://www.comprerural.com/boi-gordo-398-20-arroba-sao-paulo-dezembro/",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://www.comprerural.com/wp-content/uploads/2026/11/2026-11-29-boi-gordo-398-20-arroba-sao-paulo-dezembro.jpg",
+        "credit": "Compre Rural"
+      }
     },
     {
       "id": "2026-11-28-boi-gordo-recorde-semana",
@@ -19,7 +23,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/preco-do-boi-gordo-encerra-a-semana-com-novo-recorde.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/l5xzCJ-3bTQ-HAECaIF7V38RmMA=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/G/C/UxmUYUTACfscHxBAyjAA/dsc02792.jpg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-28-chuva-forte-domingo-alerta",
@@ -29,7 +37,11 @@
       "outlet": "Compre Rural",
       "url": "https://www.comprerural.com/chuva-forte-no-domingo-29-novembro-alerta/",
       "collectedAt": "2026-11-29",
-      "category": "clima"
+      "category": "clima",
+      "image": {
+        "url": "https://www.comprerural.com/wp-content/uploads/2026/11/2026-11-28-raios-sp.jpg",
+        "credit": "Compre Rural"
+      }
     },
     {
       "id": "2026-11-28-antimicrobianos-ue-saude-animal",
@@ -39,7 +51,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/feiras/noticia/2026/11/limitacao-a-antimicrobianos-na-ue-deve-mudar-estrategia-para-saude-animal-no-brasil.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "sanidade"
+      "category": "sanidade",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/eR3wK3Oa9PelEfCZ0s1GiTI0TRc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2025/H/l/IK0FtST9mRa2I6fTC36A/mg-9386-1-.jpg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-28-senepol-embrioes-equador",
@@ -49,7 +65,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/exportacao-inedita-leva-genetica-de-senepol-brasileiro-criado-a-sombra-ao-equador.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "exportacao"
+      "category": "exportacao",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/mJf290IHDTQUEFkYFIX1fLeGdG8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/t/m/UCO9K0RZA4bHFjJYF9Ig/whatsapp-image-2026-11-25-at-11.38.01.jpeg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-27-boi-china-400-sp",
@@ -59,7 +79,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/boi-china-de-r-400-agora-e-referencia-no-mercado-de-sp/",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2023/06/cocho-2.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-27-reino-unido-carne-bovina",
@@ -69,7 +93,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/reino-unido-considera-proibir-a-importacao-de-carne-bovina-brasileira-diz-jornal/",
       "collectedAt": "2026-11-29",
-      "category": "exportacao"
+      "category": "exportacao",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2025/04/portaldbo-reinounido.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-27-aftosa-banvaco",
@@ -79,7 +107,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/aftosa-banvaco-prepara-escudo-de-protecao/",
       "collectedAt": "2026-11-29",
-      "category": "sanidade"
+      "category": "sanidade",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/11/aftosa-banvaco-prepara-escudo-de-protecao-e1795795167902.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-27-chuva-fim-de-semana",
@@ -89,7 +121,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/11/final-de-semana-sera-de-chuva-em-grande-parte-do-brasil.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "clima"
+      "category": "clima",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/4Wp32-V7HvFIiai7vNEJ_mK3d3M=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/v/b/4s09gbQcOlsAegATgBUA/globo-rural-9-.png",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-27-credito-mata-mata-tcu",
@@ -99,7 +135,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/credito-e-investimento/noticia/2026/11/sem-prorrogacao-credito-fica-ainda-mais-caro-ao-produtor-aponta-tcu.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "politica"
+      "category": "politica",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/5zSjpxaJEyHOdU_jOde_7Z8pkNA=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2023/u/B/8VjqaNQvSj0YQ38nAKQA/real-moedadinheiro-jfcrz-abr-1701220041-1.jpg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-27-leilao-reposicao-dom-pedrito",
@@ -109,7 +149,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/reposicao-no-rs-bovinos-de-corte-a-media-de-r-4-747-cab-em-dom-pedrito/",
       "collectedAt": "2026-11-29",
-      "category": "leiloes"
+      "category": "leiloes",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2024/11/portaldbo-reposicaors.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-27-mla-iq-inteligencia-artificial",
@@ -119,7 +163,11 @@
       "outlet": "BeefPoint",
       "url": "https://beefpoint.com.br/australia-lanca-inteligencia-artificial-que-responde-a-duvidas-de-pecuaristas-com-base-em-pesquisas-cientificas/",
       "collectedAt": "2026-11-29",
-      "category": "tecnologia"
+      "category": "tecnologia",
+      "image": {
+        "url": "https://beefpoint.com.br/wp-content/uploads/2026/11/imagem_2026-11-27_095751642.png",
+        "credit": "BeefPoint"
+      }
     },
     {
       "id": "2026-11-27-reducao-marca-a-fogo",
@@ -129,7 +177,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/select_post/projeto-de-reducao-da-marca-a-fogo-no-gado-ganha-escala-no-brasil/",
       "collectedAt": "2026-11-29",
-      "category": "tecnologia"
+      "category": "tecnologia",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/11/marca-a-fogo-e1795812614645.jpeg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-27-itau-bba-oferta-boi-2027",
@@ -139,7 +191,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/menor-oferta-de-gado-deve-sustentar-precos-firmes-para-o-boi-em-2027.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/fE8nW8Cn7Kyn9ARQJ0WyXWnuUgc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/t/b/82iHMFQ22s8MAVmTn5Aw/dsc02546.jpg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-27-reposicao-sp-bezerro-caro",
@@ -149,7 +205,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/bezerro-caro-e-boi-magro-escasso-desafiam-pecuaristas-em-sp/",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/08/Capa-video-Portal_665-1.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-27-bezerro-ms-3677",
@@ -159,7 +219,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/boi-gordo-segue-firme-e-bezerro-chega-a-r-3-677-em-ms/",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/11/bom-dia-do-boi-cepea-27-11-26.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-27-ia-confinamento-campanario",
@@ -169,7 +233,11 @@
       "outlet": "Compre Rural",
       "url": "https://www.comprerural.com/fazenda-brasileira-testa-ia-no-confinamento-de-bois-e-projeta-economia-de-r-2-milhoes/",
       "collectedAt": "2026-11-29",
-      "category": "tecnologia"
+      "category": "tecnologia",
+      "image": {
+        "url": "https://www.comprerural.com/wp-content/uploads/2026/11/fzcampanario-scaled.png",
+        "credit": "Compre Rural"
+      }
     },
     {
       "id": "2026-11-27-nottus-chuva-dezembro",
@@ -179,7 +247,11 @@
       "outlet": "Compre Rural",
       "url": "https://www.comprerural.com/nottus-dezembro-deve-ter-chuva-acima-da-media-no-sul-em-sp-e-em-ms/",
       "collectedAt": "2026-11-29",
-      "category": "clima"
+      "category": "clima",
+      "image": {
+        "url": "https://www.comprerural.com/wp-content/uploads/2022/02/chuvas-voltam-sao-paulo-outubro.jpg",
+        "credit": "Compre Rural"
+      }
     },
     {
       "id": "2026-11-27-macron-criadores-contestam",
@@ -189,7 +261,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/criadores-de-bovinos-contestam-declaracao-de-macron-sobre-carne-brasileira-dopada.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "politica"
+      "category": "politica",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/hNPQ-sRVPzSin-6_NCnVIZyGJ3c=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/i/D/Kjp8crQISYa88APobsEA/2-1-.jpg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-27-leilao-embrioes-texas-longhorn",
@@ -199,7 +275,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/11/brasil-tera-leilao-de-embrioes-de-vaca-texas-longhorn-que-quebrou-recorde.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "leiloes"
+      "category": "leiloes",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/0f9KbYGZbjX10GCre6PmxYCkBEs=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/I/A/ts0QWLS6aaO75oendMvg/vaca-magnificent-texas-longhorn-foto-divulgacao-fazenda-santa-izabel.jpg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-27-simental-campeoes-2026",
@@ -209,7 +289,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/nacional-simental-simbrasil-e-simlandes-define-campeoes-de-2026/",
       "collectedAt": "2026-11-29",
-      "category": "eventos"
+      "category": "eventos",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/11/portaldbo-simental1.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-26-cepea-boi-femeas-ciclo",
@@ -219,7 +303,11 @@
       "outlet": "Notícias Agrícolas",
       "url": "https://www.noticiasagricolas.com.br/noticias/boi/431984-boi-cepea-diferenca-de-precos-entre-boi-gordo-e-femeas-sinaliza-mudancas-no-ciclo-pecuario.html",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://cdn.noticiasagricolas.com.br/dbimagens/boi-gordo-Td6WW.jpg",
+        "credit": "Notícias Agrícolas"
+      }
     },
     {
       "id": "2026-11-26-mapa-mre-nota-macron",
@@ -239,7 +327,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/exportacoes-brasileiras-de-carne-bovina-para-o-vietna-quase-quadruplicam-em-2026/",
       "collectedAt": "2026-11-29",
-      "category": "exportacao"
+      "category": "exportacao",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2025/09/CARNE-BOVINA_FRIGORIFICO-850x445.png",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-26-porto-murtinho-chuva",
@@ -249,7 +341,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/clima/noticia/2026/11/novas-chuvas-voltam-a-isolar-porto-murtinho-ms-e-agravam-situacao-nas-fazendas-de-gado.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "clima"
+      "category": "clima",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/wmmtuPGP5n2z3VTTT6sjOz7mSeo=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/Z/A/SnLkBjR2mUGkn8Y6KMHg/whatsapp-image-2026-11-26-at-15.01.08.jpeg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-26-oferta-curta-consumo-abates",
@@ -259,7 +355,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/boi-gordo-oferta-curta-sustenta-arroba-mas-consumo-limita-abates/",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/11/Bom-Dia-do-Boi-CEPEA_26-11-26.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-26-mt-carne-2036",
@@ -269,7 +369,11 @@
       "outlet": "Notícias Agrícolas",
       "url": "https://www.noticiasagricolas.com.br/noticias/boi/432041-mato-grosso-deve-produzir-15-mais-carne-bovina-ate-2036-com-ganhos-de-produtividade-e-mudancas-no-perfil-dos-abates.html",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://cdn.noticiasagricolas.com.br/dbimagens/gado-nelore-e-complexo-agroindustrial-ao-entardece-x2OsG.png",
+        "credit": "Notícias Agrícolas"
+      }
     },
     {
       "id": "2026-11-26-bicheira-eua",
@@ -279,7 +383,11 @@
       "outlet": "Notícias Agrícolas",
       "url": "https://www.noticiasagricolas.com.br/noticias/boi/432034-avanco-da-bicheira-nos-eua-adiciona-riscos-a-recuperacao-do-rebanho-bovino.html",
       "collectedAt": "2026-11-29",
-      "category": "sanidade"
+      "category": "sanidade",
+      "image": {
+        "url": "https://cdn.noticiasagricolas.com.br/dbimagens/gado-rustico-sob-bandeiras-do-texas-e-eua-EwAmq.png",
+        "credit": "Notícias Agrícolas"
+      }
     },
     {
       "id": "2026-11-26-ciclone-inmet-alerta",
@@ -289,7 +397,11 @@
       "outlet": "Compre Rural",
       "url": "https://www.comprerural.com/alerta-laranja-inmet-ciclone-quinta-26-novembro/",
       "collectedAt": "2026-11-29",
-      "category": "clima"
+      "category": "clima",
+      "image": {
+        "url": "https://www.comprerural.com/wp-content/uploads/2026/11/2026-11-25-alerta-laranja-inmet-quinta-26.jpg",
+        "credit": "Compre Rural"
+      }
     },
     {
       "id": "2026-11-26-mapa-aberturas-mercado",
@@ -299,7 +411,11 @@
       "outlet": "Ministério da Agricultura e Pecuária (MAPA)",
       "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-ira-na-nicaragua-no-peru-e-em-sao-cristovao-e-nevis",
       "collectedAt": "2026-11-29",
-      "category": "exportacao"
+      "category": "exportacao",
+      "image": {
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-ira-na-nicaragua-no-peru-e-em-sao-cristovao-e-nevis/capa-site-1150-x-700-1.png/@@images/78ccc584-8fcb-47b5-aa6c-fc0f4581a84c.png",
+        "credit": "Ministério da Agricultura e Pecuária (MAPA)"
+      }
     },
     {
       "id": "2026-11-26-seguro-rural-workshop",
@@ -309,7 +425,11 @@
       "outlet": "Ministério da Agricultura e Pecuária (MAPA)",
       "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027",
       "collectedAt": "2026-11-29",
-      "category": "politica"
+      "category": "politica",
+      "image": {
+        "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/workshop-do-seguro-rural-apresenta-resultados-e-perspectivas-para-2027/whatsapp-image-2026-11-26-at-12-53-05.jpeg/@@images/9e150f56-e341-481d-973d-4a53e7e7096b.jpeg",
+        "credit": "Ministério da Agricultura e Pecuária (MAPA)"
+      }
     },
     {
       "id": "2026-11-26-boi-europa-aditivos",
@@ -319,7 +439,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/select_post/boi-europa-impulsiona-mercado-de-aditivos-naturais-na-pecuaria/",
       "collectedAt": "2026-11-29",
-      "category": "tecnologia"
+      "category": "tecnologia",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/11/gado-no-cocho_aditivos-naturais.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-25-mt-declaracao-rebanho",
@@ -329,7 +453,11 @@
       "outlet": "Notícias Agrícolas",
       "url": "https://www.noticiasagricolas.com.br/noticias/boi/431962-produtores-rurais-tem-ate-o-dia-10-de-dezembro-para-atualizar-declaracao-de-rebanhos.html",
       "collectedAt": "2026-11-29",
-      "category": "sanidade"
+      "category": "sanidade",
+      "image": {
+        "url": "https://cdn.noticiasagricolas.com.br/dbimagens/boi-gordo-Td6WW.jpg",
+        "credit": "Notícias Agrícolas"
+      }
     },
     {
       "id": "2026-11-25-touros-leiloes-sc",
@@ -339,7 +467,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/levantamento-atualiza-precos-medios-de-touros-em-leiloes-de-santa-catarina/",
       "collectedAt": "2026-11-29",
-      "category": "leiloes"
+      "category": "leiloes",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2023/07/ATS0539.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-24-bezerro-8-85-arrobas",
@@ -349,7 +481,11 @@
       "outlet": "Notícias Agrícolas",
       "url": "https://www.noticiasagricolas.com.br/noticias/boi/431880-bezerro-custa-8-85-arrobas-de-boi-gordo-e-historico-acende-alerta-para-reposicao-em-dezembro.html",
       "collectedAt": "2026-11-29",
-      "category": "mercado"
+      "category": "mercado",
+      "image": {
+        "url": "https://cdn.noticiasagricolas.com.br/dbimagens/gado-e-tendencias-de-mercado-em-dezembro-4eCTC.png",
+        "credit": "Notícias Agrícolas"
+      }
     },
     {
       "id": "2026-11-24-ue-adia-decisao-ministro",
@@ -359,7 +495,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/pecuaria/noticia/2026/11/ministro-fala-em-indignacao-apos-ue-adiar-decisao-sobre-compra-de-carnes-e-mel-do-brasil.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "exportacao"
+      "category": "exportacao",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/0fxwbumv2FBJLOZ11qb1txUiOHA=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2024/N/J/xEcy2MS0CCYPfiMMmh8A/close-up-raw-chicken-wooden-board-with-ingredients.jpg",
+        "credit": "Globo Rural"
+      }
     },
     {
       "id": "2026-11-24-netolandia-comitiva-chinesa",
@@ -369,7 +509,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/maior-fazenda-de-terminacao-intensiva-a-pasto-do-pais-recebe-comitiva-chinesa/",
       "collectedAt": "2026-11-29",
-      "category": "exportacao"
+      "category": "exportacao",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/11/portaldbo-imac.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-24-angus-ultrablack-rankings",
@@ -379,7 +523,11 @@
       "outlet": "Portal DBO",
       "url": "https://portaldbo.com.br/angus-e-ultrablack-associacao-divulga-resultados-dos-rankings-de-2026/",
       "collectedAt": "2026-11-29",
-      "category": "eventos"
+      "category": "eventos",
+      "image": {
+        "url": "https://portaldbo.com.br/wp-content/uploads/2026/08/Angus-na-Expointer-fotografia-lucas-nunes-105-1-e1786993945798.jpg",
+        "credit": "Portal DBO"
+      }
     },
     {
       "id": "2026-11-23-pbr-ceara-cladson",
@@ -389,7 +537,11 @@
       "outlet": "Globo Rural",
       "url": "https://globorural.globo.com/cultura/noticia/2026/11/cladson-rodolfo-vence-primeira-etapa-da-pbr-no-ceara.ghtml",
       "collectedAt": "2026-11-29",
-      "category": "eventos"
+      "category": "eventos",
+      "image": {
+        "url": "https://s2-globorural.glbimg.com/KJPqvkYOsNsDInyJmj0ynIct-Wg=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_afe5c125c3bb42f0b5ae633b58923923/internal_photos/bs/2026/s/c/6vyPaqQ3m4jzWaDoZIMg/imagegen.jpeg",
+        "credit": "Globo Rural"
+      }
     }
   ]
 }
